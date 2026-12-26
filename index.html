@@ -2605,7 +2605,7 @@
             <article class="media-card">
               <div class="media-cover mcu-cover">
                 <span class="media-badge">Karakter 01</span>
-                <img src="https://upload.wikimedia.org/wikipedia/en/6/64/Hailee_Steinfeld_as_Kate_Bishop.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" alt="Kate Bishop" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <img src="https://hips.hearstapps.com/hmg-prod/images/hawkeye-season-1-kate-1637680783.jpg?crop=0.668xw:1.00xh;0.0785xw&resize=1200:*" alt="Kate Bishop" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
                 <span class="media-cover-fallback" style="display:none;">KB</span>
               </div>
               <div class="media-info">
@@ -2633,7 +2633,7 @@
             <article class="media-card">
               <div class="media-cover mcu-cover">
                 <span class="media-badge">Karakter 03</span>
-                <img src="https://static.wikia.nocookie.net/marvelcinematicuniverse/images/d/d7/Daredevil_Infobox.jpg/revision/latest?cb=20260319203044" alt="Daredevil" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <img src="https://variety.com/wp-content/uploads/2018/10/daredevil-season-3-e1539888008263.jpg?w=1000&h=667&crop=1" alt="Daredevil" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
                 <span class="media-cover-fallback" style="display:none;">DD</span>
               </div>
               <div class="media-info">
@@ -2925,6 +2925,7 @@
       <div class="song-modal-body">
         <div class="spotify-stage" style="background:linear-gradient(145deg, rgba(86, 146, 248, 0.16), var(--surface-soft));">
           <div class="spotify-stage-top">
+            <span id="charModalCoverFallback" class="spotify-stage-cover" style="display:none;place-items:center;background:linear-gradient(145deg,rgba(96,165,250,.24),var(--surface-soft));color:var(--accent);font-size:1.2rem;font-weight:800;" aria-hidden="true"></span>
             <img id="charModalCover" src="" alt="" class="spotify-stage-cover" style="object-position:top center;" />
             <div>
               <div class="spotify-stage-kicker" style="color:var(--accent);">Profil Karakter • Marvel</div>
@@ -4209,11 +4210,11 @@
         "name": "Kate Bishop",
         "alias": "Pemanah Muda & Penerus Hawkeye • Diperankan oleh Hailee Steinfeld",
         "role_tag": "Fokus Cerita & Dinamika Penerus",
-        "cover": "https://upload.wikimedia.org/wikipedia/en/6/64/Hailee_Steinfeld_as_Kate_Bishop.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+        "cover": "https://hips.hearstapps.com/hmg-prod/images/hawkeye-season-1-kate-1637680783.jpg?crop=0.668xw:1.00xh;0.0785xw,0&resize=1200:*",
         "gallery": [
+          "https://hips.hearstapps.com/hmg-prod/images/hawkeye-season-1-kate-1637680783.jpg?crop=0.668xw:1.00xh;0.0785xw,0&resize=1200:*",
           "https://upload.wikimedia.org/wikipedia/en/6/64/Hailee_Steinfeld_as_Kate_Bishop.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
-          "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/d/d9/Kate_Bishop_Infobox.jpg/revision/latest?cb=20240222150059",
-          "https://hips.hearstapps.com/hmg-prod/images/hawkeye-season-1-kate-1637680783.jpg?crop=0.668xw:1.00xh;0.0785xw,0&resize=1200:*"
+          "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/d/d9/Kate_Bishop_Infobox.jpg/revision/latest?cb=20240222150059"
         ],
         "highlights": [
           "Keahlian: Panahan presisi, bela diri, dan ketangkasan",
@@ -4273,11 +4274,11 @@
             "name": "Daredevil",
             "alias": "Matt Murdock • Diperankan oleh Charlie Cox",
             "role_tag": "Penegak Keadilan & Keteguhan Prinsip",
-            "cover": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/d/d7/Daredevil_Infobox.jpg/revision/latest?cb=20260319203044",
+            "cover": "https://variety.com/wp-content/uploads/2018/10/daredevil-season-3-e1539888008263.jpg?w=1000&h=667&crop=1",
             "gallery": [
+                  "https://variety.com/wp-content/uploads/2018/10/daredevil-season-3-e1539888008263.jpg?w=1000&h=667&crop=1",
                   "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/d/d7/Daredevil_Infobox.jpg/revision/latest?cb=20260319203044",
-                  "https://upload.wikimedia.org/wikipedia/en/1/1b/Charlie_Cox_Daredevil.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
-                  "https://variety.com/wp-content/uploads/2018/10/daredevil-season-3-e1539888008263.jpg?w=1000&h=667&crop=1"
+                  "https://upload.wikimedia.org/wikipedia/en/1/1b/Charlie_Cox_Daredevil.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"
             ],
             "highlights": [
                   "Keahlian: Indra tajam, bela diri jarak dekat, dan keahlian hukum",
@@ -4318,13 +4319,23 @@
       }
 
       const coverEl = document.getElementById('charModalCover');
-      coverEl.src = ch.cover;
+      const coverFallback = document.getElementById('charModalCoverFallback');
       coverEl.alt = ch.name;
+      coverEl.style.display = 'block';
       coverEl.style.width = '92px';
       coverEl.style.height = '92px';
       coverEl.style.borderRadius = '16px';
       coverEl.style.objectFit = 'cover';
       coverEl.style.objectPosition = 'top center';
+      if (coverFallback) {
+        coverFallback.textContent = ch.name.split(/\s+/).map((part) => part[0]).join('').slice(0, 2).toUpperCase();
+        coverFallback.style.display = 'none';
+      }
+      coverEl.onerror = () => {
+        coverEl.style.display = 'none';
+        if (coverFallback) coverFallback.style.display = 'grid';
+      };
+      coverEl.src = ch.cover;
 
       let highlightWrap = document.getElementById('charHighlightTags');
       if (!highlightWrap) {
@@ -4352,15 +4363,28 @@
         ch.gallery.forEach((imgSrc, idx) => {
           const thumbBtn = document.createElement('button');
           thumbBtn.type = 'button';
-          thumbBtn.style.cssText = 'padding:0;border:2px solid var(--border);border-radius:12px;overflow:hidden;aspect-ratio:4/3;background:#0b1120;cursor:pointer;transition:transform 0.18s ease, border-color 0.18s ease;';
+          thumbBtn.style.cssText = 'position:relative;padding:0;border:2px solid var(--border);border-radius:12px;overflow:hidden;aspect-ratio:4/3;background:#0b1120;cursor:pointer;transition:transform 0.18s ease, border-color 0.18s ease;';
           if (idx === 0) thumbBtn.style.borderColor = 'var(--accent)';
           const img = document.createElement('img');
           img.src = imgSrc;
           img.alt = `${ch.name} — tampilan ${idx + 1}`;
           img.style.cssText = 'width:100%;height:100%;object-fit:cover;object-position:top center;display:block;';
-          img.onerror = function() { this.style.opacity = '0.25'; };
+          const fallback = document.createElement('span');
+          fallback.textContent = ch.name.split(/\s+/).map((part) => part[0]).join('').slice(0, 2).toUpperCase();
+          fallback.style.cssText = 'display:none;position:absolute;inset:0;place-items:center;background:linear-gradient(145deg,rgba(96,165,250,.24),var(--surface-soft));color:var(--accent);font-size:1.1rem;font-weight:800;letter-spacing:.08em;';
+          img.onerror = function() {
+            this.style.display = 'none';
+            fallback.style.display = 'grid';
+          };
           thumbBtn.appendChild(img);
+          thumbBtn.appendChild(fallback);
           thumbBtn.onclick = () => {
+            coverEl.onerror = () => {
+              coverEl.style.display = 'none';
+              if (coverFallback) coverFallback.style.display = 'grid';
+            };
+            coverEl.style.display = 'block';
+            if (coverFallback) coverFallback.style.display = 'none';
             coverEl.src = imgSrc;
             galleryGrid.querySelectorAll('button').forEach((b) => {
               b.style.borderColor = 'var(--border)';
