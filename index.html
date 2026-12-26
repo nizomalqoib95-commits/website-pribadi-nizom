@@ -1,0 +1,4575 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>M. Nizom Al Qoib — Website Pribadi</title>
+  <meta name="description" content="Website pribadi M. Nizom Al Qoib, siswa kelas 10 RPL 2 SMK Bina Cipta Palembang. Berisi cerita pribadi, riwayat pendidikan, hobi, musik favorit, film Marvel Studio, kartu ucapan, dan kontak." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="M. Nizom Al Qoib — Website Pribadi" />
+  <meta property="og:description" content="Profil, riwayat pendidikan, playlist & lagu favorit, film & serial Marvel Studio, serta kartu ucapan pribadi M. Nizom Al Qoib." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+        :root {
+      --bg: #f4f6fa;
+      --bg-mesh-1: rgba(37, 99, 235, 0.06);
+      --bg-mesh-2: rgba(14, 165, 233, 0.045);
+      --dot-color: rgba(15, 23, 42, 0.035);
+      --surface: #ffffff;
+      --surface-soft: #edf2f8;
+      --text: #152033;
+      --muted: #52627d;
+      --border: #d7e0ed;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --accent-soft: rgba(37, 99, 235, 0.1);
+      --header-bg: rgba(244, 246, 250, 0.86);
+      --radius-lg: 24px;
+      --radius-md: 18px;
+      --radius-sm: 11px;
+      --shadow: 0 12px 30px rgba(15, 23, 42, 0.05);
+      --shadow-hover: 0 18px 38px rgba(37, 99, 235, 0.13);
+    }
+
+    [data-theme="dark"] {
+      --bg: #0b111e;
+      --bg-mesh-1: rgba(96, 165, 250, 0.12);
+      --bg-mesh-2: rgba(56, 189, 248, 0.075);
+      --dot-color: rgba(148, 163, 184, 0.045);
+      --surface: #121b2d;
+      --surface-soft: #19253c;
+      --text: #eaf0f9;
+      --muted: #98a9c4;
+      --border: #253452;
+      --accent: #60a5fa;
+      --accent-hover: #93c5fd;
+      --accent-soft: rgba(96, 165, 250, 0.15);
+      --header-bg: rgba(11, 17, 30, 0.86);
+      --shadow: 0 16px 36px rgba(2, 6, 15, 0.45);
+      --shadow-hover: 0 20px 42px rgba(96, 165, 250, 0.18);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      background-color: var(--bg);
+      background-image:
+        radial-gradient(ellipse 75% 45% at 15% 0%, var(--bg-mesh-1), transparent 65%),
+        radial-gradient(ellipse 65% 40% at 88% 12%, var(--bg-mesh-2), transparent 65%),
+        radial-gradient(var(--dot-color) 1px, transparent 1px);
+      background-size: 100% 100%, 100% 100%, 24px 24px;
+      background-attachment: fixed;
+      color: var(--text);
+      font-size: 16px;
+      line-height: 1.78;
+      letter-spacing: -0.005em;
+      transition: background-color 0.25s ease, color 0.25s ease;
+      overflow-x: hidden;
+    }
+
+    /* Scroll Progress Bar */
+    .scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0%;
+      background: linear-gradient(90deg, var(--accent), #38bdf8);
+      z-index: 70;
+      transition: width 0.1s linear;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 22px;
+    }
+
+    /* Header */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background: var(--header-bg);
+      -webkit-backdrop-filter: blur(14px);
+      backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-wrap {
+      height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      font-weight: 800;
+      font-size: 1.18rem;
+      letter-spacing: -0.02em;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .brand span {
+      color: var(--accent);
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .nav-links a {
+      position: relative;
+      transition: color 0.2s ease;
+      white-space: nowrap;
+      padding: 4px 0;
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--accent);
+    }
+
+    .nav-links a.active::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: -2px;
+      height: 2px;
+      border-radius: 999px;
+      background: var(--accent);
+    }
+
+    .icon-btn {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: var(--radius-sm);
+      padding: 8px 13px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+      transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .icon-btn:hover {
+      border-color: var(--accent);
+    }
+
+    .icon-btn:active {
+      transform: scale(0.96);
+    }
+
+    .menu-btn {
+      display: none;
+    }
+
+    /* Hero */
+    .hero {
+      padding: 52px 0 32px;
+    }
+
+    .hero-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 42px;
+      box-shadow: var(--shadow);
+      display: grid;
+      grid-template-columns: 1.45fr 1fr;
+      gap: 36px;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, transparent, var(--accent), #38bdf8, transparent);
+      opacity: 0.9;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.82rem;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+      border: 1px solid rgba(79, 142, 247, 0.25);
+    }
+
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #22c55e;
+      box-shadow: 0 0 0 3px rgba(34, 197, 94, 0.22);
+      animation: pulse 2.2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.65; transform: scale(1.15); }
+    }
+
+    h1 {
+      font-size: clamp(1.95rem, 4vw, 2.75rem);
+      line-height: 1.2;
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      margin-bottom: 14px;
+    }
+
+    .hero-copy p {
+      color: var(--muted);
+      font-size: 0.98rem;
+      margin-bottom: 14px;
+    }
+
+    .hero-copy p:last-of-type {
+      margin-bottom: 24px;
+    }
+
+    .btn-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 20px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 0.92rem;
+      font-family: inherit;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.15s ease, background-color 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, color 0.2s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.97);
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #ffffff;
+      box-shadow: 0 6px 18px rgba(37, 99, 235, 0.22);
+    }
+
+    .btn-primary:hover {
+      background: var(--accent-hover);
+      box-shadow: 0 8px 22px rgba(37, 99, 235, 0.3);
+    }
+
+    .btn-secondary {
+      background: var(--surface-soft);
+      color: var(--text);
+      border-color: var(--border);
+    }
+
+    .btn-secondary:hover {
+      border-color: var(--accent);
+    }
+
+    .profile-box {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 26px;
+    }
+
+    /* Logo Profil NQ + PD */
+    .logo-emblem {
+      width: 104px;
+      height: 104px;
+      border-radius: 26px;
+      border: 2px solid var(--accent);
+      background: linear-gradient(155deg, rgba(79, 142, 247, 0.24), #131c2e);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2px;
+      margin-bottom: 16px;
+      box-shadow: 0 8px 22px rgba(37, 99, 235, 0.18);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      cursor: default;
+    }
+
+    .logo-emblem:hover {
+      transform: translateY(-3px) scale(1.02);
+      box-shadow: 0 12px 28px rgba(79, 142, 247, 0.28);
+    }
+
+    .logo-main {
+      font-size: 1.8rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      line-height: 1.05;
+      color: #f8fafc;
+    }
+
+    .logo-sub {
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.24em;
+      line-height: 1.2;
+      color: #93c5fd;
+    }
+
+    .profile-name {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+
+    .profile-sub {
+      color: var(--muted);
+      font-size: 0.9rem;
+      margin-bottom: 16px;
+    }
+
+    .info-list {
+      list-style: none;
+      font-size: 0.9rem;
+    }
+
+    .info-list li {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      padding: 10px 0;
+      border-top: 1px solid var(--border);
+    }
+
+    .info-list span:first-child {
+      color: var(--muted);
+      flex-shrink: 0;
+    }
+
+    .info-list span:last-child {
+      font-weight: 600;
+      text-align: right;
+    }
+
+    .quick-stats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+    }
+
+    .stat-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 8px;
+    }
+
+    .stat-num {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: var(--accent);
+      line-height: 1.2;
+    }
+
+    .stat-label {
+      font-size: 0.73rem;
+      color: var(--muted);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    /* Sections */
+    section {
+      padding: 36px 0;
+      scroll-margin-top: 78px;
+    }
+
+    .section-header {
+      margin-bottom: 22px;
+    }
+
+    .section-kicker {
+      display: inline-block;
+      font-size: 0.76rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .section-title {
+      font-size: 1.56rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 6px;
+    }
+
+    .section-desc {
+      color: var(--muted);
+      font-size: 0.96rem;
+      max-width: 780px;
+    }
+
+    /* Deskripsi Pribadi */
+    .story-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 32px 34px;
+      box-shadow: var(--shadow);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .story-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      bottom: 0;
+      width: 4px;
+      background: linear-gradient(180deg, var(--accent), #38bdf8);
+    }
+
+    .story-block {
+      padding: 15px 18px;
+      border-radius: var(--radius-sm);
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      margin-bottom: 14px;
+      transition: border-color 0.2s ease;
+    }
+
+    .story-block:hover {
+      border-color: var(--accent);
+    }
+
+    .story-block:last-child {
+      margin-bottom: 0;
+    }
+
+    .story-label {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+
+    .story-card p {
+      color: var(--muted);
+      font-size: 0.96rem;
+      margin: 0;
+    }
+
+    .story-highlight {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    /* Riwayat Pendidikan */
+    .edu-timeline {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 18px;
+    }
+
+    .edu-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--accent);
+      border-radius: var(--radius-md);
+      padding: 20px 22px;
+      box-shadow: var(--shadow);
+      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .edu-item:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .edu-item.edu-current {
+      background: var(--surface-soft);
+      border-color: var(--accent);
+    }
+
+    .edu-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+
+    .edu-meta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    .edu-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 28px;
+      height: 28px;
+      padding: 0 6px;
+      border-radius: 8px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 800;
+    }
+
+    .edu-current .edu-num {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .edu-year {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .edu-item h3 {
+      margin: 0 0 6px;
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .edu-item p {
+      margin: 0;
+      font-size: 0.92rem;
+      line-height: 1.65;
+      color: var(--muted);
+    }
+
+    /* Hobi Grid & Cards */
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 26px;
+      box-shadow: var(--shadow);
+      transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--accent);
+    }
+
+    .card-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 13px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 1.25rem;
+      font-weight: 700;
+      display: grid;
+      place-items: center;
+      margin-bottom: 14px;
+    }
+
+    .card h3 {
+      font-size: 1.09rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .card p {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    /* Spotify Banner & Carousel (Lagu) */
+    .playlist-banner {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 16px;
+    }
+
+    .playlist-meta h3 {
+      font-size: 1.12rem;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .playlist-meta p {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .media-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+      flex-wrap: wrap;
+    }
+
+    .search-input {
+      flex: 1;
+      min-width: 220px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 10px 14px;
+      font-size: 0.9rem;
+      font-family: inherit;
+      outline: none;
+      transition: border-color 0.2s ease;
+    }
+
+    .search-input:focus {
+      border-color: var(--accent);
+    }
+
+    .media-count {
+      font-size: 0.84rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    .carousel-wrapper {
+      position: relative;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .media-carousel {
+      display: flex;
+      gap: 16px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      padding: 8px 4px 18px;
+      scrollbar-width: thin;
+      scrollbar-color: var(--accent) transparent;
+      flex: 1;
+    }
+
+    .media-carousel::-webkit-scrollbar {
+      height: 6px;
+    }
+
+    .media-carousel::-webkit-scrollbar-track {
+      background: transparent;
+    }
+
+    .media-carousel::-webkit-scrollbar-thumb {
+      background: var(--border);
+      border-radius: 999px;
+    }
+
+    .media-carousel::-webkit-scrollbar-thumb:hover {
+      background: var(--accent);
+    }
+
+    .media-card {
+      flex: 0 0 220px;
+      scroll-snap-align: start;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .media-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-4px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .media-card.hidden {
+      display: none;
+    }
+
+    .media-cover {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      background: linear-gradient(145deg, rgba(79, 142, 247, 0.24), #111827);
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .media-cover.mcu-cover {
+      aspect-ratio: 3 / 4;
+    }
+
+    .media-cover img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .media-cover.mcu-cover img {
+      object-position: top center;
+    }
+
+    .media-cover-fallback {
+      font-size: 1.8rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      color: rgba(248, 250, 252, 0.92);
+      text-transform: uppercase;
+      padding: 0 10px;
+      text-align: center;
+    }
+
+    .media-badge {
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      background: rgba(11, 16, 27, 0.78);
+      -webkit-backdrop-filter: blur(6px);
+      backdrop-filter: blur(6px);
+      color: #93c5fd;
+      font-size: 0.74rem;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+      border: 1px solid rgba(147, 197, 253, 0.3);
+    }
+
+    .media-info {
+      padding: 14px 16px 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 10px;
+      flex: 1;
+    }
+
+    .media-title {
+      font-size: 0.95rem;
+      font-weight: 700;
+      line-height: 1.35;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .media-sub {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-top: 3px;
+    }
+
+    .media-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 8px 12px;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 700;
+      border: 1px solid rgba(79, 142, 247, 0.25);
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    .media-link:hover {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
+    .media-pill-btn {
+      width: 100%;
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    .trailer-btn {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+
+    .trailer-btn:hover {
+      background: var(--accent-hover);
+      border-color: var(--accent-hover);
+    }
+
+    /* Marvel MCU Section */
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 20px;
+    }
+
+    .filter-btn {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--muted);
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .filter-btn:hover,
+    .filter-btn.active {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .mcu-group {
+      margin-bottom: 26px;
+    }
+
+    .mcu-group:last-child {
+      margin-bottom: 0;
+    }
+
+    .mcu-group.hidden {
+      display: none;
+    }
+
+    .mcu-group-title {
+      font-size: 1.08rem;
+      font-weight: 700;
+      margin-bottom: 14px;
+      color: var(--text);
+    }
+
+    .mcu-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 16px;
+    }
+
+    .mcu-grid .media-card {
+      flex: unset;
+    }
+
+    /* Song Detail & Spotify-like Modal */
+    .song-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 210;
+      background: rgba(8, 12, 22, 0.86);
+      -webkit-backdrop-filter: blur(8px);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+      overflow-y: auto;
+    }
+
+    .song-modal.open {
+      display: flex;
+    }
+
+    .song-modal-box {
+      width: min(740px, 100%);
+      max-height: 90vh;
+      overflow-y: auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.6);
+    }
+
+    .song-modal-head {
+      position: sticky;
+      top: 0;
+      z-index: 5;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 20px;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .song-modal-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .spotify-stage {
+      background: linear-gradient(145deg, rgba(30, 215, 96, 0.14), var(--surface-soft));
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+    }
+
+    .spotify-stage-top {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .spotify-stage-cover {
+      width: 68px;
+      height: 68px;
+      border-radius: 12px;
+      object-fit: cover;
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+
+    .spotify-stage-kicker {
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #22c55e;
+      margin-bottom: 2px;
+    }
+
+    .spotify-stage-title {
+      font-size: 1.15rem;
+      font-weight: 800;
+      line-height: 1.25;
+    }
+
+    .spotify-stage-artist {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    .spotify-embed-frame {
+      width: 100%;
+      height: 152px;
+      border: 0;
+      border-radius: 12px;
+      background: #0b1120;
+      display: block;
+    }
+
+    .song-info-card {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px 18px;
+    }
+
+    .song-info-card h4 {
+      font-size: 0.98rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+
+    .song-info-card p {
+      font-size: 0.92rem;
+      color: var(--muted);
+      line-height: 1.72;
+    }
+
+    .lyric-breakdown-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 8px;
+    }
+
+    .lyric-breakdown-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+    }
+
+    .lyric-part-tag {
+      display: inline-block;
+      font-size: 0.75rem;
+      font-weight: 800;
+      color: var(--accent);
+      background: var(--accent-soft);
+      padding: 2px 9px;
+      border-radius: 999px;
+      margin-bottom: 5px;
+    }
+
+    .lyric-part-desc {
+      font-size: 0.89rem;
+      color: var(--muted);
+      line-height: 1.65;
+    }
+
+    .song-modal-footer-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-top: 4px;
+    }
+
+    .btn-spotify {
+      background: #1db954;
+      color: #ffffff;
+      border-color: #1db954;
+    }
+
+    .btn-spotify:hover {
+      background: #1ed760;
+      border-color: #1ed760;
+    }
+
+    /* Trailer Modal */
+    .video-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: rgba(8, 12, 22, 0.84);
+      -webkit-backdrop-filter: blur(8px);
+      backdrop-filter: blur(8px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .video-modal.open {
+      display: flex;
+    }
+
+    .video-box {
+      width: min(820px, 100%);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 22px 54px rgba(0, 0, 0, 0.55);
+    }
+
+    .video-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      padding: 14px 18px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .video-frame {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border: 0;
+      display: block;
+      background: #090d16;
+    }
+
+    .close-modal {
+      background: var(--surface-soft);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 6px 12px;
+      cursor: pointer;
+      font-weight: 700;
+      font-family: inherit;
+    }
+
+    .close-modal:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .carousel-btn {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 1.1rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      box-shadow: var(--shadow);
+      transition: border-color 0.2s ease, color 0.2s ease, transform 0.15s ease;
+    }
+
+    .carousel-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .carousel-btn:active {
+      transform: scale(0.92);
+    }
+
+    /* Kartu Ucapan / Pesan Pengunjung */
+    .greeting-layout {
+      display: grid;
+      grid-template-columns: 1fr 1.25fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    .greeting-info-card,
+    .greeting-form-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow);
+    }
+
+    .greeting-info-card h3 {
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .greeting-info-card p {
+      color: var(--muted);
+      font-size: 0.92rem;
+      margin-bottom: 14px;
+    }
+
+    .privacy-note {
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+      border-radius: 12px;
+      padding: 14px 16px;
+      font-size: 0.86rem;
+      color: var(--muted);
+    }
+
+    .privacy-note strong {
+      color: var(--text);
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-label {
+      display: block;
+      font-size: 0.86rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .form-control {
+      width: 100%;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 12px;
+      padding: 11px 14px;
+      font-size: 0.92rem;
+      font-family: inherit;
+      outline: none;
+      transition: border-color 0.2s ease, background-color 0.2s ease;
+    }
+
+    .form-control:focus {
+      border-color: var(--accent);
+    }
+
+    textarea.form-control {
+      min-height: 120px;
+      resize: vertical;
+    }
+
+    .form-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .char-counter {
+      font-size: 0.8rem;
+      color: var(--muted);
+    }
+
+    .form-status {
+      margin-top: 14px;
+      padding: 12px 14px;
+      border-radius: 12px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      display: none;
+    }
+
+    .form-status.success {
+      display: block;
+      background: rgba(22, 163, 74, 0.16);
+      color: #15803d;
+      border: 1px solid rgba(22, 163, 74, 0.35);
+    }
+
+    [data-theme="dark"] .form-status.success {
+      background: rgba(34, 197, 94, 0.16);
+      color: #4ade80;
+      border: 1px solid rgba(74, 222, 128, 0.35);
+    }
+
+    .form-status.error {
+      display: block;
+      background: rgba(239, 68, 68, 0.14);
+      color: #ef4444;
+      border: 1px solid rgba(239, 68, 68, 0.3);
+    }
+
+    /* Contact Grid */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .contact-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      transition: border-color 0.22s ease, transform 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .contact-item:hover {
+      border-color: var(--accent);
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .contact-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+
+    .contact-value {
+      font-size: 1.04rem;
+      font-weight: 700;
+      word-break: break-word;
+    }
+
+    .contact-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn-sm {
+      padding: 8px 14px;
+      font-size: 0.84rem;
+      border-radius: var(--radius-sm);
+    }
+
+    .contact-wide {
+      grid-column: 1 / -1;
+    }
+
+    /* Reveal Animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(18px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+
+    .reveal.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Back to Top */
+    .top-btn {
+      position: fixed;
+      bottom: 24px;
+      left: 24px;
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-size: 1.15rem;
+      font-weight: 700;
+      cursor: pointer;
+      box-shadow: var(--shadow);
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(10px);
+      transition: opacity 0.25s ease, transform 0.25s ease, border-color 0.2s ease;
+      z-index: 90;
+    }
+
+    .top-btn.show {
+      opacity: 1;
+      pointer-events: auto;
+      transform: translateY(0);
+    }
+
+    .top-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: #0f172a;
+      color: #f8fafc;
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      padding: 12px 18px;
+      border-radius: 12px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      box-shadow: 0 12px 28px rgba(2, 6, 23, 0.45);
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: opacity 0.25s ease, transform 0.25s ease;
+      z-index: 100;
+    }
+
+    :root:not([data-theme="dark"]) .toast {
+      background: #152033;
+      color: #f8fafc;
+      border-color: rgba(21, 32, 51, 0.2);
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 40px;
+      padding: 28px 0;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 1060px) {
+      .nav-links {
+        gap: 10px;
+        font-size: 0.8rem;
+      }
+    }
+
+    @media (max-width: 880px) {
+      .menu-btn {
+        display: inline-flex;
+      }
+
+      .nav-links {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        right: 0;
+        background: var(--surface);
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+        padding: 18px 22px;
+      }
+
+      .nav-links.open {
+        display: flex;
+      }
+    }
+
+    @media (max-width: 860px) {
+      .hero-card {
+        grid-template-columns: 1fr;
+        padding: 28px;
+      }
+
+      .story-card,
+      .greeting-info-card,
+      .greeting-form-card {
+        padding: 24px;
+      }
+
+      .grid-4,
+      .edu-timeline,
+      .contact-grid,
+      .greeting-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .contact-wide {
+        grid-column: auto;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .carousel-btn {
+        display: none;
+      }
+
+      .media-card {
+        flex: 0 0 185px;
+      }
+    }
+  
+    body {
+      font-size: 16px;
+      line-height: 1.8;
+      letter-spacing: -0.004em;
+    }
+
+    p {
+      line-height: 1.8;
+    }
+
+    .song-empty-state {
+      width: 100%;
+      padding: 28px 20px;
+      text-align: center;
+      background: var(--surface);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius-md);
+      color: var(--muted);
+      font-size: 0.92rem;
+      display: none;
+    }
+
+    .song-empty-state.show {
+      display: block;
+    }
+
+    .section-header {
+      position: relative;
+    }
+
+    .section-kicker {
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      border: 1px solid rgba(96, 165, 250, 0.22);
+    }
+
+    .card-icon {
+      border: 1px solid rgba(96, 165, 250, 0.25);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+    }
+
+    .media-card {
+      -webkit-backdrop-filter: blur(6px);
+      backdrop-filter: blur(6px);
+    }
+
+    .media-title {
+      letter-spacing: -0.01em;
+    }
+
+    .hero-card,
+    .story-card,
+    .greeting-info-card,
+    .greeting-form-card,
+    .playlist-banner {
+      backdrop-filter: blur(10px);
+    }
+
+
+    /* Spotify-like Now Playing & Lyrics Modal Enhancements */
+    .spotify-hero-card {
+      background: linear-gradient(155deg, rgba(29, 185, 84, 0.24), rgba(18, 27, 45, 0.94) 55%, var(--surface-soft));
+      border: 1px solid rgba(30, 215, 96, 0.28);
+      border-radius: 18px;
+      padding: 18px;
+      box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
+    }
+
+    :root:not([data-theme="dark"]) .spotify-hero-card {
+      background: linear-gradient(155deg, rgba(29, 185, 84, 0.14), rgba(255, 255, 255, 0.96) 58%, var(--surface-soft));
+      border-color: rgba(29, 185, 84, 0.32);
+    }
+
+    .spotify-np-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 14px;
+      flex-wrap: wrap;
+    }
+
+    .spotify-brand-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: rgba(29, 185, 84, 0.16);
+      color: #22c55e;
+      border: 1px solid rgba(34, 197, 94, 0.35);
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+    }
+
+    .spotify-np-main {
+      display: grid;
+      grid-template-columns: 112px 1fr;
+      gap: 16px;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+
+    .spotify-np-cover {
+      width: 112px;
+      height: 112px;
+      border-radius: 14px;
+      object-fit: cover;
+      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.45);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .spotify-np-meta {
+      min-width: 0;
+    }
+
+    .spotify-np-kicker {
+      font-size: 0.73rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: #22c55e;
+      margin-bottom: 4px;
+    }
+
+    .spotify-np-title {
+      font-size: 1.25rem;
+      font-weight: 800;
+      line-height: 1.25;
+      color: var(--text);
+      margin-bottom: 3px;
+    }
+
+    .spotify-np-artist {
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .spotify-np-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .spotify-tag {
+      font-size: 0.74rem;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+    }
+
+    .spotify-lyrics-panel {
+      background: linear-gradient(180deg, rgba(29, 185, 84, 0.12), var(--surface-soft));
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px 18px;
+    }
+
+    .spotify-lyrics-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+
+    .spotify-lyrics-head h4 {
+      font-size: 0.98rem;
+      font-weight: 800;
+      color: var(--text);
+      margin: 0;
+    }
+
+    .lyric-line-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .lyric-line-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 3px solid #22c55e;
+      border-radius: 12px;
+      padding: 11px 14px;
+      transition: transform 0.18s ease, border-color 0.18s ease;
+    }
+
+    .lyric-line-card:hover {
+      transform: translateX(3px);
+      border-color: #22c55e;
+    }
+
+    .lyric-line-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 4px;
+      flex-wrap: wrap;
+    }
+
+    .lyric-section-badge {
+      display: inline-block;
+      font-size: 0.73rem;
+      font-weight: 800;
+      color: #22c55e;
+      background: rgba(34, 197, 94, 0.14);
+      padding: 2px 9px;
+      border-radius: 999px;
+    }
+
+    .lyric-mood-label {
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--muted);
+    }
+
+    .lyric-summary-text {
+      font-size: 0.9rem;
+      color: var(--text);
+      font-weight: 600;
+      line-height: 1.55;
+      margin-bottom: 3px;
+    }
+
+    .lyric-detail-text {
+      font-size: 0.84rem;
+      color: var(--muted);
+      line-height: 1.6;
+    }
+
+    .film-card-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      margin-top: 8px;
+    }
+
+    .film-detail-btn {
+      background: var(--surface-soft);
+      color: var(--text);
+      border-color: var(--border);
+    }
+
+    .film-detail-btn:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .film-modal-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .film-overview-box {
+      display: grid;
+      grid-template-columns: 120px 1fr;
+      gap: 16px;
+      align-items: center;
+      background: var(--surface-soft);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 15px;
+    }
+
+    .film-overview-poster {
+      width: 120px;
+      aspect-ratio: 3 / 4;
+      border-radius: 12px;
+      object-fit: cover;
+      object-position: top center;
+      border: 1px solid var(--border);
+    }
+
+    .film-tab-bar {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+    }
+
+    .film-tab-btn {
+      background: var(--surface-soft);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 7px 14px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      font-family: inherit;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .film-tab-btn.active,
+    .film-tab-btn:hover {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    .film-panel {
+      display: none;
+    }
+
+    .film-panel.active {
+      display: block;
+    }
+
+    @media (max-width: 600px) {
+      .spotify-np-main,
+      .film-overview-box {
+        grid-template-columns: 1fr;
+      }
+
+      .spotify-np-cover,
+      .film-overview-poster {
+        width: 96px;
+        height: 96px;
+      }
+
+      .film-overview-poster {
+        width: 110px;
+        height: auto;
+      }
+    }
+
+    .story-card em {
+      font-style: italic;
+      color: var(--text);
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <header>
+    <div class="container nav-wrap">
+      <a href="#" class="brand">Nizom<span>.</span></a>
+
+      <div class="nav-right">
+        <nav class="nav-links" id="navLinks">
+          <a href="#tentang">Tentang</a>
+          <a href="#cerita">Cerita</a>
+          <a href="#pendidikan">Pendidikan</a>
+          <a href="#hobi">Hobi</a>
+          <a href="#musik">Musik</a>
+          <a href="#film-mcu">Film Marvel Studio</a>
+          <a href="#ucapan">Kartu Ucapan</a>
+          <a href="#kontak">Kontak</a>
+        </nav>
+
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="Ganti Tema">☀ Mode Terang</button>
+        <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="Buka Menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="tentang">
+      <div class="container">
+        <div class="hero-card reveal visible">
+          <div class="hero-copy">
+            <span class="status-pill">
+              <span class="status-dot"></span>
+              Kelas 10 RPL 2 • SMK Bina Cipta Palembang
+            </span>
+            <h1>Halo, saya M. Nizom Al Qoib</h1>
+            <p>
+              Saya adalah siswa kelas 10 RPL 2 di SMK Bina Cipta Palembang yang gemar mengeksplorasi
+              dunia teknologi, menyusun kode, membuat animasi, menonton film, serta bermain game di waktu luang.
+            </p>
+            <p>
+              Website ini saya bangun sebagai ruang perkenalan diri, riwayat pendidikan, catatan musik
+              dan film favorit, kartu ucapan privat ke email, serta informasi kontak.
+            </p>
+            <div class="btn-group">
+              <a href="#film-mcu" class="btn btn-primary">Jelajahi Film Marvel Studio</a>
+              <a href="#musik" class="btn btn-secondary">Lihat Playlist &amp; Lagu</a>
+            </div>
+          </div>
+
+          <aside class="profile-box">
+            <div class="logo-emblem" aria-label="Logo NQ PD">
+              <span class="logo-main">NQ</span>
+              <span class="logo-sub">PD</span>
+            </div>
+
+            <div class="profile-name">M. Nizom Al Qoib</div>
+            <div class="profile-sub">Pelajar RPL • Palembang</div>
+            <ul class="info-list">
+              <li>
+                <span>Nama</span>
+                <span>M. Nizom Al Qoib</span>
+              </li>
+              <li>
+                <span>Kelas</span>
+                <span>10 RPL 2</span>
+              </li>
+              <li>
+                <span>Sekolah</span>
+                <span>SMK Bina Cipta Palembang</span>
+              </li>
+              <li>
+                <span>Minat</span>
+                <span>Ngoding, Animasi, Film &amp; Game</span>
+              </li>
+            </ul>
+
+            <div class="quick-stats" aria-label="Ringkasan profil dan koleksi favorit">
+              <div class="stat-box">
+                <div class="stat-num">19</div>
+                <div class="stat-label">Trek Musik</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-num">8</div>
+                <div class="stat-label">Film &amp; Serial</div>
+              </div>
+              <div class="stat-box">
+                <div class="stat-num">3</div>
+                <div class="stat-label">Karakter MCU</div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section id="cerita">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Profil Singkat</span>
+          <h2 class="section-title">Cerita &amp; Deskripsi Pribadi</h2>
+          <p class="section-desc">
+            Gambaran singkat mengenai keseharian, proses belajar, dan hal-hal yang menumbuhkan minat saya.
+          </p>
+        </div>
+
+        <article class="story-card reveal">
+          <div class="story-block">
+            <span class="story-label">Belajar &amp; Teknologi</span>
+            <p>
+              Sebagai siswa <span class="story-highlight">10 RPL 2 di SMK Bina Cipta Palembang</span>, saya
+              sedang membangun fondasi di bidang Rekayasa Perangkat Lunak. Bagi saya, belajar teknologi bukan
+              sekadar menghafal baris kode, melainkan melatih cara berpikir runtut, memecahkan masalah saat
+              menemukan <em>error</em>, serta mengubah ide sederhana menjadi karya yang bermanfaat bagi banyak orang.
+            </p>
+          </div>
+
+          <div class="story-block">
+            <span class="story-label">Kreativitas &amp; Waktu Luang</span>
+            <p>
+              Di luar jam pelajaran, saya senang bereksperimen dengan gerakan animasi, menonton film, dan
+              bermain game untuk menyegarkan pikiran. Ketiganya membantu saya memahami bagaimana visual,
+              alur cerita, dan interaksi saling berpadu sehingga sebuah karya terasa lebih hidup.
+            </p>
+          </div>
+
+          <div class="story-block">
+            <span class="story-label">Suasana &amp; Musik</span>
+            <p>
+              Musik menjadi teman setia saat saya bersantai maupun ketika perlu fokus menyelesaikan tugas.
+              Daftar putar saya memadukan pop Indonesia, balada yang penuh emosi, nuansa retro atau
+              nostalgia, hingga lagu barat dan rilisan modern yang selaras dengan berbagai suasana hati.
+            </p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="pendidikan">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Perjalanan Belajar</span>
+          <h2 class="section-title">Riwayat Pendidikan</h2>
+          <p class="section-desc">
+            Jenjang pendidikan yang pernah saya tempuh hingga saat ini.
+          </p>
+        </div>
+
+        <div class="edu-timeline reveal">
+          <article class="edu-item">
+            <div class="edu-top">
+              <div class="edu-meta">
+                <span class="edu-num">01</span>
+                <span class="edu-level">Taman Kanak-Kanak</span>
+              </div>
+              <span class="edu-year">2016-2017</span>
+            </div>
+            <h3>TK Qobilla</h3>
+            <p>Langkah awal mengenal belajar, kreativitas, dan pertemanan.</p>
+          </article>
+
+          <article class="edu-item">
+            <div class="edu-top">
+              <div class="edu-meta">
+                <span class="edu-num">02</span>
+                <span class="edu-level">Sekolah Dasar</span>
+              </div>
+              <span class="edu-year">2017-2023</span>
+            </div>
+            <h3>SD Muhammadiyah 09 Palembang</h3>
+            <p>Masa membangun dasar pengetahuan akademik dan kebiasaan belajar di Sekolah Dasar.</p>
+          </article>
+
+          <article class="edu-item">
+            <div class="edu-top">
+              <div class="edu-meta">
+                <span class="edu-num">03</span>
+                <span class="edu-level">Sekolah Menengah Pertama</span>
+              </div>
+              <span class="edu-year">2023-2026</span>
+            </div>
+            <h3>SMP Negeri 08 Palembang</h3>
+            <p>Tahap berkembangnya rasa ingin tahu, kemandirian, dan minat digital.</p>
+          </article>
+
+          <article class="edu-item edu-current">
+            <div class="edu-top">
+              <div class="edu-meta">
+                <span class="edu-num">04</span>
+                <span class="edu-level">SMK • 10 RPL 2</span>
+              </div>
+              <span class="edu-year">2026-2029</span>
+            </div>
+            <h3>SMK Bina Cipta Palembang</h3>
+            <p>Menjalani pendidikan di kelas 10 RPL 2 untuk mendalami Rekayasa Perangkat Lunak.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="hobi">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Aktivitas Luang</span>
+          <h2 class="section-title">Hobi &amp; Kegiatan</h2>
+          <p class="section-desc">
+            Beberapa kegiatan yang sering saya lakukan di waktu luang untuk mengasah kreativitas dan
+            menjaga semangat belajar.
+          </p>
+        </div>
+
+        <div class="grid-4">
+          <article class="card reveal">
+            <div class="card-icon">&lt;/&gt;</div>
+            <h3>Ngoding</h3>
+            <p>
+              Berlatih menyusun kode, memahami logika program, dan membuat tampilan halaman web sederhana
+              sambil terus belajar dari proyek-proyek kecil.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon">✦</div>
+            <h3>Membuat Animasi</h3>
+            <p>
+              Mencoba membuat gerakan, transisi, dan elemen visual agar ide atau cerita terlihat lebih hidup
+              dan menarik untuk ditonton.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon">▶</div>
+            <h3>Menonton Film</h3>
+            <p>
+              Menikmati alur cerita, sinematografi, dan semesta film favorit di waktu santai maupun akhir pekan.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <div class="card-icon">◈</div>
+            <h3>Bermain Game &amp; Lainnya</h3>
+            <p>
+              Bermain game untuk mengisi waktu santai, melatih ketangkasan, serta mencoba beragam hobi
+              kreatif lain di luar kegiatan sekolah.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="musik">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Daftar Putar</span>
+          <h2 class="section-title">Musik &amp; Playlist Favorit</h2>
+          <p class="section-desc">
+            Geser kartu ke samping untuk menjelajahi lagu favorit beserta penyanyinya, atau buka playlist Spotify saya.
+          </p>
+        </div>
+
+        <div class="playlist-banner reveal">
+          <div class="playlist-meta">
+            <h3>Playlist Spotify Pribadi</h3>
+            <p>Buka langsung daftar putar di Spotify untuk mendengarkan lagu-lagu pilihan saya.</p>
+          </div>
+          <div class="btn-group">
+            <a
+              href="https://open.spotify.com/playlist/12PnjabBRboYf5deCD7Y4X?si=e7bcb55a98d1461a&pt=86a1ade6a4eae9a5b8d8de74134a54e9"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+            >
+              Buka Playlist Spotify
+            </a>
+            <button
+              type="button"
+              class="btn btn-secondary"
+              onclick="copyText('https://open.spotify.com/playlist/12PnjabBRboYf5deCD7Y4X?si=e7bcb55a98d1461a&pt=86a1ade6a4eae9a5b8d8de74134a54e9', 'Link playlist Spotify disalin')"
+            >
+              Salin Link
+            </button>
+          </div>
+        </div>
+
+        <div class="media-toolbar reveal">
+          <input
+            type="text"
+            id="songSearch"
+            class="search-input"
+            placeholder="Cari judul lagu atau penyanyi..."
+            aria-label="Cari judul lagu atau penyanyi"
+          />
+          <span class="media-count" id="songCount">Menampilkan 19 dari 19 lagu</span>
+        </div>
+
+        <div class="carousel-wrapper reveal">
+          <button type="button" class="carousel-btn" id="slideSongLeft" aria-label="Geser lagu ke kiri">←</button>
+
+          <div class="media-carousel" id="songGrid">
+            <div class="media-card" data-search="am i bothering you? reality club">
+              <div class="media-cover">
+                <span class="media-badge">01</span>
+                <img src="https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a7/0c/03/a70c0335-d4ee-2bca-a724-d605508a4457/23UMGIM51089.rgb.jpg/600x600bb.webp" alt="Am I Bothering You? - Reality Club" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <span class="media-cover-fallback" style="display:none;">RC</span>
+              </div>
+              <div class="media-info">
+                <div>
+                  <div class="media-title">Am I Bothering You?</div>
+                  <div class="media-sub">Reality Club</div>
+                </div>
+                <button type="button" class="media-link media-pill-btn" onclick="openSongModal('01')">Lihat Lagu</button>
+              </div>
+            </div>
+            <div class="media-card" data-search="magnolia magnolia celebration">
+              <div class="media-cover">
+                <span class="media-badge">02</span>
+                <img src="https://i.scdn.co/image/ab67616d0000b273a1747c65e8a8dffde09ab201" alt="Magnolia - Magnolia Celebration" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <span class="media-cover-fallback" style="display:none;">MC</span>
+              </div>
+              <div class="media-info">
+                <div>
+                  <div class="media-title">Magnolia</div>
+                  <div class="media-sub">Magnolia Celebration</div>
+                </div>
+                <button type="button" class="media-link media-pill-btn" onclick="openSongModal('02')">Lihat Lagu</button>
+              </div>
+            </div>
+            <div class="media-card" data-search="tahta hatiku #pendampingmu fajar noor">
+              <div class="media-cover">
+                <span class="media-badge">03</span>
+                <img src="https://images.genius.com/204431509a2dbf1caaed16c6f97b8bc9.1000x1000x1.png" alt="Tahta Hatiku #Pendampingmu - Fajar Noor" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <span class="media-cover-fallback" style="display:none;">FN</span>
+              </div>
+              <div class="media-info">
+                <div>
+                  <div class="media-title">Tahta Hatiku #Pendampingmu</div>
+                  <div class="media-sub">Fajar Noor</div>
+                </div>
+                <button type="button" class="media-link media-pill-btn" onclick="openSongModal('03')">Lihat Lagu</button>
+              </div>
+            </div>
+            <div class="media-card" data-search="dekat di hati ran">
+              <div class="media-cover">
+                <span class="media-badge">04</span>
+                <img src="https://i.scdn.co/image/ab67616d0000b27363c18c58392610c8303246e6" alt="Dekat di Hati - RAN" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <span class="media-cover-fallback" style="display:none;">RAN</span>
+              </div>
+              <div class="media-info">
+                <div>
+                  <div class="media-title">Dekat di Hati</div>
+                  <div class="media-sub">RAN</div>
+                </div>
+                <button type="button" class="media-link media-pill-btn" onclick="openSongModal('04')">Lihat Lagu</button>
+              </div>
+            </div>
+            <div class="media-card" data-search="titik nadir kahitna feat. monita tahalea">
+              <div class="media-cover">
+                <span class="media-badge">05</span>
+                <img src="https://musica.id/wordpress/wp-content/uploads/2026/01/Cover-ArtworkTitik-Nadir-Kahitna-ft-Monita-Tahalea-1-Large.jpeg" alt="Titik Nadir - Kahitna feat. Monita Tahalea" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <span class="media-cover-fallback" style="display:none;">KH</span>
+              </div>
+              <div class="media-info">
+                <div>
+                  <div class="media-title">Titik Nadir</div>
+                  <div class="media-sub">Kahitna feat. Monita Tahalea</div>
+                </div>
+                <button type="button" class="media-link media-pill-btn" onclick="openSongModal('05')">Lihat Lagu</button>
+              </div>
+            </div>
+            <div class="media-card" data-search="mantan terindah kahitna">
+              <div class="media-cover">
+                <span class="media-badge">06</span>
+                <img src="https://i.scdn.co/image/ab67616d0000b273c657a717d8957efe80692cb5" alt="Mantan Terindah - Kahitna" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <span class="media-cover-fallback" style="display:none;">KH</span>
+              </div>
+              <div class="media-info">
+                <div>
+                  <div class="media-title">Mantan Terindah</div>
+                  <div class="media-sub">Kahitna</div>
+                </div>
+                <button type="button" class="media-link media-pill-btn" onclick="openSongModal('06')">Lihat Lagu</button>
+              </div>
+            </div>
+            <div class="media-card" data-search="mr. perfectly fine taylor swift">
+              <div class="media-cover">
+                <span class="media-badge">07</span>
+                <img src="https://i.scdn.co/image/ab67616d0000b27345731927c3396bb4c0276543" alt="Mr. Perfectly Fine - Taylor Swift" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <span class="media-cover-fallback" style="display:none;">TS</span>
+              </div>
+              <div class="media-info">
+                <div>
+                  <div class="media-title">Mr. Perfectly Fine</div>
+                  <div class="media-sub">Taylor Swift</div>
+                </div>
+                <button type="button" class="media-link media-pill-btn" onclick="openSongModal('07')">Lihat Lagu</button>
+              </div>
+            </div>
+            <div class="media-card" data-search="payphone maroon 5">
+              <div class="media-cover">
+                <span class="media-badge">08</span>
+                <img src="https://i.scdn.co/image/ab67616d0000b273e4911247a197be8e377c321a" alt="Payphone - Maroon 5" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <span class="media-cover-fallback" style="display:none;">M5</span>
+              </div>
+              <div class="media-info">
+                <div>
+                  <div class="media-title">Payphone</div>
+                  <div class="media-sub">Maroon 5</div>
+                </div>
+                <button type="button" class="media-link media-pill-btn" onclick="openSongModal('08')">Lihat Lagu</button>
+              </div>
+            </div>
+            <div class="media-card" data-search="soulmate kahitna">
+              <div class="media-cover">
+                <span class="media-badge">09</span>
+                <img src="https://i.scdn.co/image/ab67616d0000b2738d1fbd72d38a1008018d6c09" alt="Soulmate - Kahitna" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <span class="media-cover-fallback" style="display:none;">KH</span>
+              </div>
+              <div class="media-info">
+                <div>
+                  <div class="media-title">Soulmate</div>
+                  <div class="media-sub">Kahitna</div>
+                </div>
+                <button type="button" class="media-link media-pill-btn" onclick="openSongModal('09')">Lihat Lagu</button>
+              </div>
+            </div>
+            <div class="media-card" data-search="the man who can&#39;t be moved the script">
+              <div class="media-cover">
+                <span class="media-badge">10</span>
+                <img src="https://i.scdn.co/image/ab67616d0000b273f33a9f529c12f79b116eb218" alt="The Man Who Can't Be Moved - The Script" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <span class="media-cover-fallback" style="display:none;">SC</span>
+              </div>
+              <div class="media-info">
+                <div>
+                  <div class="media-title">The Man Who Can't Be Moved</div>
+                  <div class="media-sub">The Script</div>
+                </div>
+                <button type="button" class="media-link media-pill-btn" onclick="openSongModal('10')">Lihat Lagu</button>
+              </div>
+            </div>
+            <div class="media-card" data-search="apalah (arti menunggu) raisa">
+              <div class="media-cover">
+                <span class="media-badge">11</span>
+                <img src="https://i.scdn.co/image/ab67616d0000b273b3c45d431f9a3f057b511b25" alt="Apalah (Arti Menunggu) - Raisa" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <span class="media-cover-fallback" style="display:none;">RS</span>
+              </div>
+              <div class="media-info">
+                <div>
+                  <div class="media-title">Apalah (Arti Menunggu)</div>
+                  <div class="media-sub">Raisa</div>
+                </div>
+                <button type="button" class="media-link media-pill-btn" onclick="openSongModal('11')">Lihat Lagu</button>
+              </div>
+            </div>
+            <div class="media-card" data-search="pelangi hivi!">
+              <div class="media-cover">
+                <span class="media-badge">12</span>
+                <img src="https://images.genius.com/af8011000e208a9c97ce589084fa4b26.1000x1000x1.png" alt="Pelangi - HIVI!" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <span class="media-cover-fallback" style="display:none;">HV</span>
+              </div>
+              <div class="media-info">
+                <div>
+                  <div class="media-title">Pelangi</div>
+                  <div class="media-sub">HIVI!</div>
+                </div>
+                <button type="button" class="media-link media-pill-btn" onclick="openSongModal('12')">Lihat Lagu</button>
+              </div>
+            </div>
+            <div class="media-card" data-search="firasat marcell">
+              <div class="media-cover">
+                <span class="media-badge">13</span>
+                <img src="https://i.scdn.co/image/ab67616d0000b273df28df674016bb665fec81ef" alt="Firasat - Marcell" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <span class="media-cover-fallback" style="display:none;">MS</span>
+              </div>
+              <div class="media-info">
+                <div>
+                  <div class="media-title">Firasat</div>
+                  <div class="media-sub">Marcell</div>
+                </div>
+                <button type="button" class="media-link media-pill-btn" onclick="openSongModal('13')">Lihat Lagu</button>
+              </div>
+            </div>
+            <div class="media-card" data-search="stupid song olivia rodrigo">
+              <div class="media-cover">
+                <span class="media-badge">14</span>
+                <img src="https://i.scdn.co/image/ab67616d0000b2738f28ce4c1d4fcc0bda32b452" alt="Stupid Song - Olivia Rodrigo" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <span class="media-cover-fallback" style="display:none;">OR</span>
+              </div>
+              <div class="media-info">
+                <div>
+                  <div class="media-title">Stupid Song</div>
+                  <div class="media-sub">Olivia Rodrigo</div>
+                </div>
+                <button type="button" class="media-link media-pill-btn" onclick="openSongModal('14')">Lihat Lagu</button>
+              </div>
+            </div>
+            <div class="media-card" data-search="somebody&#39;s pleasure (extended version) aziz hedra">
+              <div class="media-cover">
+                <span class="media-badge">15</span>
+                <img src="https://i.scdn.co/image/ab67616d0000b273f5faa0210ef1e0aa62a351d4" alt="Somebody's Pleasure (Extended Version) - Aziz Hedra" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <span class="media-cover-fallback" style="display:none;">AH</span>
+              </div>
+              <div class="media-info">
+                <div>
+                  <div class="media-title">Somebody's Pleasure (Extended Version)</div>
+                  <div class="media-sub">Aziz Hedra</div>
+                </div>
+                <button type="button" class="media-link media-pill-btn" onclick="openSongModal('15')">Lihat Lagu</button>
+              </div>
+            </div>
+            <div class="media-card" data-search="somebody&#39;s pleasure aziz hedra">
+              <div class="media-cover">
+                <span class="media-badge">16</span>
+                <img src="https://i.scdn.co/image/ab67616d0000b273ce3c658e212e70529ba47676" alt="Somebody's Pleasure - Aziz Hedra" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <span class="media-cover-fallback" style="display:none;">AH</span>
+              </div>
+              <div class="media-info">
+                <div>
+                  <div class="media-title">Somebody's Pleasure</div>
+                  <div class="media-sub">Aziz Hedra</div>
+                </div>
+                <button type="button" class="media-link media-pill-btn" onclick="openSongModal('16')">Lihat Lagu</button>
+              </div>
+            </div>
+            <div class="media-card" data-search="lihat kebunku (taman bunga) aku jeje">
+              <div class="media-cover">
+                <span class="media-badge">17</span>
+                <img src="https://i.scdn.co/image/ab67616d0000b27323a15d3a2c0fc3d9bb6c5911" alt="Lihat Kebunku (Taman Bunga) - Aku Jeje" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <span class="media-cover-fallback" style="display:none;">AJ</span>
+              </div>
+              <div class="media-info">
+                <div>
+                  <div class="media-title">Lihat Kebunku (Taman Bunga)</div>
+                  <div class="media-sub">Aku Jeje</div>
+                </div>
+                <button type="button" class="media-link media-pill-btn" onclick="openSongModal('17')">Lihat Lagu</button>
+              </div>
+            </div>
+            <div class="media-card" data-search="melukis senja budi doremi">
+              <div class="media-cover">
+                <span class="media-badge">18</span>
+                <img src="https://i.scdn.co/image/ab67616d0000b27337f883f98514a0852046e2f0" alt="Melukis Senja - Budi Doremi" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <span class="media-cover-fallback" style="display:none;">BD</span>
+              </div>
+              <div class="media-info">
+                <div>
+                  <div class="media-title">Melukis Senja</div>
+                  <div class="media-sub">Budi Doremi</div>
+                </div>
+                <button type="button" class="media-link media-pill-btn" onclick="openSongModal('18')">Lihat Lagu</button>
+              </div>
+            </div>
+            <div class="media-card" data-search="multo cup of joe">
+              <div class="media-cover">
+                <span class="media-badge">19</span>
+                <img src="https://i.scdn.co/image/ab67616d0000b273394048503e3be0e65e962638" alt="Multo - Cup of Joe" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <span class="media-cover-fallback" style="display:none;">CJ</span>
+              </div>
+              <div class="media-info">
+                <div>
+                  <div class="media-title">Multo</div>
+                  <div class="media-sub">Cup of Joe</div>
+                </div>
+                <button type="button" class="media-link media-pill-btn" onclick="openSongModal('19')">Lihat Lagu</button>
+              </div>
+            </div>
+            <div class="song-empty-state" id="songEmptyState">Tidak ada lagu yang cocok dengan kata kunci pencarian. Coba kata kunci lain atau hapus pencarian.</div>
+          </div>
+
+          <button type="button" class="carousel-btn" id="slideSongRight" aria-label="Geser lagu ke kanan">→</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="film-mcu">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Semesta Favorit</span>
+          <h2 class="section-title">Film Favorit Marvel Studio</h2>
+          <p class="section-desc">
+            MCU (Marvel Cinematic Universe) &amp; semesta terkait — daftar film, serial/show, dan karakter favorit saya. Klik tombol trailer pada film Avengers: Endgame untuk memutar cuplikan video.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" role="group" aria-label="Filter kategori Marvel">
+          <button type="button" class="filter-btn active" data-filter="all">Semua</button>
+          <button type="button" class="filter-btn" data-filter="film">Film Favorit</button>
+          <button type="button" class="filter-btn" data-filter="show">Show / Serial</button>
+          <button type="button" class="filter-btn" data-filter="karakter">Karakter</button>
+        </div>
+
+        <div class="mcu-group reveal" data-category="film">
+          <h3 class="mcu-group-title">Film Favorit</h3>
+          <div class="mcu-grid">
+            <article class="media-card">
+              <div class="media-cover mcu-cover">
+                <span class="media-badge">Film 01</span>
+                <img src="https://m.media-amazon.com/images/M/MV5BMTc5MDE2ODcwNV5BMl5BanBnXkFtZTgwMzI2NzQ2NzM@._V1_.jpg" alt="Avengers: Endgame" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <span class="media-cover-fallback" style="display:none;">AE</span>
+              </div>
+              <div class="media-info">
+                <div>
+                  <div class="media-title">Avengers: Endgame</div>
+                  <div class="media-sub">Rilis: 2019</div>
+                </div>
+                <div class="film-card-actions"><button type="button" class="media-link media-pill-btn trailer-btn" onclick="openTrailer('Avengers: Endgame (2019) — Official Trailer', 'https://www.youtube.com/embed/TcMBFSGVi1c')">▶ Tonton Trailer</button><button type="button" class="media-link media-pill-btn film-detail-btn" onclick="openFilmDetail('endgame')">♪ Cerita, Tema &amp; Trailer</button></div>
+              </div>
+            </article>
+
+            <article class="media-card">
+              <div class="media-cover mcu-cover">
+                <span class="media-badge">Film 02</span>
+                <img src="https://mediaproxy.tvtropes.org/width/1200/https://static.tvtropes.org/pmwiki/pub/images/img_2740_0.jpeg" alt="Doctor Strange in the Multiverse of Madness" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <span class="media-cover-fallback" style="display:none;">DS2</span>
+              </div>
+              <div class="media-info">
+                <div>
+                  <div class="media-title">Doctor Strange in the Multiverse of Madness</div>
+                  <div class="media-sub">Rilis: 2022</div>
+                </div>
+                <div class="film-card-actions"><button type="button" class="media-link media-pill-btn trailer-btn" onclick="openTrailer('Doctor Strange in the Multiverse of Madness (2022) — Official Trailer', 'https://www.youtube.com/embed/aWzlQ2N6qqg')">▶ Tonton Trailer</button><button type="button" class="media-link media-pill-btn film-detail-btn" onclick="openFilmDetail('ds2')">♪ Cerita, Tema &amp; Trailer</button></div>
+              </div>
+            </article>
+
+            <article class="media-card">
+              <div class="media-cover mcu-cover">
+                <span class="media-badge">Film 03</span>
+                <img src="https://cdn0-production-images-kly.akamaized.net/ORO5BMauxeVgQwK2gm4tM-5PmQg=/1200x1600/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/3626225/original/083910500_1636362148-FDo0mohVQAAP5Td.jpg" alt="Spider-Man: No Way Home" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <span class="media-cover-fallback" style="display:none;">NWH</span>
+              </div>
+              <div class="media-info">
+                <div>
+                  <div class="media-title">Spider-Man: No Way Home</div>
+                  <div class="media-sub">Rilis: 2021</div>
+                </div>
+                <div class="film-card-actions"><button type="button" class="media-link media-pill-btn trailer-btn" onclick="openTrailer('Spider-Man: No Way Home (2021) — Official Trailer', 'https://www.youtube.com/embed/JfVOs4VSpmA')">▶ Tonton Trailer</button><button type="button" class="media-link media-pill-btn film-detail-btn" onclick="openFilmDetail('nwh')">♪ Cerita, Tema &amp; Trailer</button></div>
+              </div>
+            </article>
+
+            <article class="media-card">
+              <div class="media-cover mcu-cover">
+                <span class="media-badge">Film 04</span>
+                <img src="https://m.media-amazon.com/images/M/MV5BZTk5ODY0MmQtMzA3Ni00NGY1LThiYzItZThiNjFiNDM4MTM3XkEyXkFqcGc@._V1_QL75_UX380_CR0%2C0%2C380%2C562_.jpg" alt="Deadpool &amp; Wolverine" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <span class="media-cover-fallback" style="display:none;">D&amp;W</span>
+              </div>
+              <div class="media-info">
+                <div>
+                  <div class="media-title">Deadpool &amp; Wolverine</div>
+                  <div class="media-sub">Rilis: 2024</div>
+                </div>
+                <div class="film-card-actions"><button type="button" class="media-link media-pill-btn trailer-btn" onclick="openTrailer('Deadpool & Wolverine (2024) — Trailer 2 Oficial Dublado', 'https://www.youtube.com/embed/dEbe0rS4Z2A')">▶ Tonton Trailer</button><button type="button" class="media-link media-pill-btn film-detail-btn" onclick="openFilmDetail('dpw')">♪ Cerita, Tema &amp; Trailer</button></div>
+              </div>
+            </article>
+
+            <article class="media-card">
+              <div class="media-cover mcu-cover">
+                <span class="media-badge">Film 05</span>
+                <img src="https://media.themoviedb.org/t/p/w500/tYfijzolzgoMOtegh1Y7j2Enorg.jpg" alt="X-Men: Days of Future Past" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <span class="media-cover-fallback" style="display:none;">DOFP</span>
+              </div>
+              <div class="media-info">
+                <div>
+                  <div class="media-title">X-Men: Days of Future Past</div>
+                  <div class="media-sub">Rilis: 2014</div>
+                </div>
+                <div class="film-card-actions"><button type="button" class="media-link media-pill-btn trailer-btn" onclick="openTrailer('X-Men: Days of Future Past (2014) — Official Trailer', 'https://www.youtube.com/embed/6acRHWnfZAE')">▶ Tonton Trailer</button><button type="button" class="media-link media-pill-btn film-detail-btn" onclick="openFilmDetail('xmendfp')">♪ Cerita, Tema &amp; Trailer</button></div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="mcu-group reveal" data-category="show">
+          <h3 class="mcu-group-title">Show / Serial Favorit</h3>
+          <div class="mcu-grid">
+            <article class="media-card">
+              <div class="media-cover mcu-cover">
+                <span class="media-badge">Show 01</span>
+                <img src="https://cdn.marvel.com/content/2x/hawkeye_lob_crd_04.jpg" alt="Hawkeye" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <span class="media-cover-fallback" style="display:none;">HK</span>
+              </div>
+              <div class="media-info">
+                <div>
+                  <div class="media-title">Hawkeye</div>
+                  <div class="media-sub">Rilis: 2021</div>
+                </div>
+                <div class="film-card-actions"><button type="button" class="media-link media-pill-btn trailer-btn" onclick="openTrailer('Hawkeye (2021) — Official Trailer', 'https://www.youtube.com/embed/5VYb3B1ETlk')">▶ Tonton Trailer</button><button type="button" class="media-link media-pill-btn film-detail-btn" onclick="openFilmDetail('hawkeye')">♪ Cerita, Tema &amp; Trailer</button></div>
+              </div>
+            </article>
+
+            <article class="media-card">
+              <div class="media-cover mcu-cover">
+                <span class="media-badge">Show 02</span>
+                <img src="https://m.media-amazon.com/images/M/MV5BYzA2YjM2ZWQtYTZhMS00OTI3LTlhYzQtZjBiZWZkMDdlNjA5XkEyXkFqcGc@._V1_QL75_UX380_CR0%2C0%2C380%2C562_.jpg" alt="Loki" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <span class="media-cover-fallback" style="display:none;">LK</span>
+              </div>
+              <div class="media-info">
+                <div>
+                  <div class="media-title">Loki</div>
+                  <div class="media-sub">Rilis: 2021</div>
+                </div>
+                <div class="film-card-actions"><button type="button" class="media-link media-pill-btn trailer-btn" onclick="openTrailer('Loki (2021) — Official Trailer', 'https://www.youtube.com/embed/dug56u8NN7g')">▶ Tonton Trailer</button><button type="button" class="media-link media-pill-btn film-detail-btn" onclick="openFilmDetail('loki')">♪ Cerita, Tema &amp; Trailer</button></div>
+              </div>
+            </article>
+
+            <article class="media-card">
+              <div class="media-cover mcu-cover">
+                <span class="media-badge">Show 03</span>
+                <img src="https://i.redd.it/ywwaj2lkzore1.jpeg" alt="Moon Knight" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <span class="media-cover-fallback" style="display:none;">MK</span>
+              </div>
+              <div class="media-info">
+                <div>
+                  <div class="media-title">Moon Knight</div>
+                  <div class="media-sub">Rilis: 2022</div>
+                </div>
+                <div class="film-card-actions"><button type="button" class="media-link media-pill-btn trailer-btn" onclick="openTrailer('Moon Knight (2022) — Official Trailer', 'https://www.youtube.com/embed/x7Krla_UxRg')">▶ Tonton Trailer</button><button type="button" class="media-link media-pill-btn film-detail-btn" onclick="openFilmDetail('moonknight')">♪ Cerita, Tema &amp; Trailer</button></div>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="mcu-group reveal" data-category="karakter">
+          <h3 class="mcu-group-title">Karakter Favorit</h3>
+          <div class="mcu-grid">
+            <article class="media-card">
+              <div class="media-cover mcu-cover">
+                <span class="media-badge">Karakter 01</span>
+                <img src="https://upload.wikimedia.org/wikipedia/en/6/64/Hailee_Steinfeld_as_Kate_Bishop.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" alt="Kate Bishop" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <span class="media-cover-fallback" style="display:none;">KB</span>
+              </div>
+              <div class="media-info">
+                <div>
+                  <div class="media-title">Kate Bishop</div>
+                </div>
+                <button type="button" class="media-link media-pill-btn" onclick="openCharacterModal('01')">Lihat Karakter</button>
+              </div>
+            </article>
+
+            <article class="media-card">
+              <div class="media-cover mcu-cover">
+                <span class="media-badge">Karakter 02</span>
+                <img src="https://i.guim.co.uk/img/media/f76e2c99e1d0683752be0bc8708f37a09cb4c124/0_205_3072_1843/master/3072.jpg?width=1200&quality=85&auto=format&fit=max&s=76cf40bec019f46ed89492c8fdad0193" alt="Tony Stark" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <span class="media-cover-fallback" style="display:none;">TS</span>
+              </div>
+              <div class="media-info">
+                <div>
+                  <div class="media-title">Tony Stark</div>
+                </div>
+                <button type="button" class="media-link media-pill-btn" onclick="openCharacterModal('02')">Lihat Karakter</button>
+              </div>
+            </article>
+
+            <article class="media-card">
+              <div class="media-cover mcu-cover">
+                <span class="media-badge">Karakter 03</span>
+                <img src="https://static.wikia.nocookie.net/marvelcinematicuniverse/images/d/d7/Daredevil_Infobox.jpg/revision/latest?cb=20260319203044" alt="Daredevil" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <span class="media-cover-fallback" style="display:none;">DD</span>
+              </div>
+              <div class="media-info">
+                <div>
+                  <div class="media-title">Daredevil</div>
+                </div>
+                <button type="button" class="media-link media-pill-btn" onclick="openCharacterModal('03')">Lihat Karakter</button>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="ucapan">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Kotak Pesan</span>
+          <h2 class="section-title">Kartu Ucapan &amp; Pesan Pribadi</h2>
+          <p class="section-desc">
+            Kirim ucapan, saran, atau pesan langsung ke email saya. Pesan tidak ditampilkan publik di halaman ini.
+          </p>
+        </div>
+
+        <div class="greeting-layout">
+          <aside class="greeting-info-card reveal">
+            <h3>Cara Kerja Pesan</h3>
+            <p>
+              Pengunjung dapat menulis nama, email balasan (opsional), jenis kartu ucapan, serta isi pesan.
+              Saat dikirim, pesan diteruskan langsung ke email pribadi saya.
+            </p>
+            <div class="privacy-note">
+              <strong>Privasi &amp; Balasan</strong>
+              Hanya saya yang mengakses kotak masuk email tersebut untuk membaca dan membalas pesan.
+            </div>
+          </aside>
+
+          <form class="greeting-form-card reveal" id="greetingForm" action="https://formspree.io/f/xgaypqge" method="POST">
+            <div class="form-group">
+              <label class="form-label" for="senderName">Nama Pengirim *</label>
+              <input
+                type="text"
+                id="senderName"
+                name="name"
+                class="form-control"
+                placeholder="Tulis namamu atau panggilan"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="senderEmail">Email Kamu (opsional, untuk dibalas)</label>
+              <input
+                type="email"
+                id="senderEmail"
+                name="email"
+                class="form-control"
+                placeholder="nama@contoh.com"
+              />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="cardType">Jenis Kartu Ucapan</label>
+              <select id="cardType" name="card_type" class="form-control">
+                <option value="Salam & Silaturahmi">Salam &amp; Silaturahmi</option>
+                <option value="Ucapan Selamat / Apresiasi">Ucapan Selamat / Apresiasi</option>
+                <option value="Saran & Masukan Website">Saran &amp; Masukan Website</option>
+                <option value="Rekomendasi Lagu / Film / Game">Rekomendasi Lagu / Film / Game</option>
+                <option value="Menyatakan perasaan">Menyatakan perasaan</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="messageText">Isi Ucapan atau Pesan *</label>
+              <textarea
+                id="messageText"
+                name="message"
+                class="form-control"
+                maxlength="600"
+                placeholder="Tulis ucapan atau pesanmu di sini..."
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-footer">
+              <span class="char-counter" id="charCounter">0 / 600 karakter</span>
+              <button type="submit" class="btn btn-primary" id="submitBtn">Kirim ke Email</button>
+            </div>
+
+            <div class="form-status" id="formStatus" role="status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontak">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Terhubung</span>
+          <h2 class="section-title">Kontak &amp; Media Sosial</h2>
+          <p class="section-desc">
+            Kamu juga bisa menghubungi saya lewat WhatsApp atau email, maupun mampir ke akun media sosial saya
+            di bawah ini.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-item reveal">
+            <div>
+              <div class="contact-label">WhatsApp 1</div>
+              <div class="contact-value">089668959382</div>
+            </div>
+            <div class="contact-actions">
+              <a href="https://wa.me/6289668959382" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Chat WA</a>
+              <button type="button" class="btn btn-secondary btn-sm" onclick="copyText('089668959382', 'Nomor WA 1 disalin')">Salin</button>
+            </div>
+          </div>
+
+          <div class="contact-item reveal">
+            <div>
+              <div class="contact-label">WhatsApp 2</div>
+              <div class="contact-value">089675971600</div>
+            </div>
+            <div class="contact-actions">
+              <a href="https://wa.me/6289675971600" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">Chat WA</a>
+              <button type="button" class="btn btn-secondary btn-sm" onclick="copyText('089675971600', 'Nomor WA 2 disalin')">Salin</button>
+            </div>
+          </div>
+
+          <div class="contact-item reveal">
+            <div>
+              <div class="contact-label">Email</div>
+              <div class="contact-value">nizomalqoib95@gmail.com</div>
+            </div>
+            <div class="contact-actions">
+              <a href="mailto:nizomalqoib95@gmail.com" class="btn btn-primary btn-sm">Kirim Email</a>
+              <button type="button" class="btn btn-secondary btn-sm" onclick="copyText('nizomalqoib95@gmail.com', 'Email disalin')">Salin</button>
+            </div>
+          </div>
+
+          <div class="contact-item reveal">
+            <div>
+              <div class="contact-label">Instagram</div>
+              <div class="contact-value">@alqoib</div>
+            </div>
+            <div class="contact-actions">
+              <a href="https://www.instagram.com/alqoib?utm_source=ig_web_button_share_sheet&cnvx=ZDNlZDc0MzIxNw==" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Buka Instagram</a>
+            </div>
+          </div>
+
+          <div class="contact-item contact-wide reveal">
+            <div>
+              <div class="contact-label">TikTok</div>
+              <div class="contact-value">@メRNzmメ</div>
+            </div>
+            <div class="contact-actions">
+              <a href="https://www.tiktok.com/@1.handsome_boy" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">Buka TikTok</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; <span id="year"></span> M. Nizom Al Qoib • 10 RPL 2 SMK Bina Cipta Palembang</p>
+    </div>
+  </footer>
+
+  <div class="video-modal" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="videoTitle" onclick="if(event.target===this) closeTrailer()">
+    <div class="video-box" style="max-height:92vh;overflow-y:auto;">
+      <div class="video-head" style="position:sticky;top:0;z-index:5;background:var(--surface);">
+        <strong id="videoTitle">Trailer &amp; Detail Film</strong>
+        <button type="button" class="close-modal" onclick="closeTrailer()">✕ Tutup</button>
+      </div>
+
+      <div class="film-modal-body">
+        <div class="film-overview-box" id="filmOverviewBox" style="display:none;">
+          <img id="filmModalPoster" src="" alt="" class="film-overview-poster" />
+          <div>
+            <div class="spotify-np-kicker" style="color:var(--accent);" id="filmModalType">Film / Serial MCU</div>
+            <div class="spotify-np-title" id="filmModalHeading" style="font-size:1.2rem;">Judul Film</div>
+            <div class="spotify-np-artist" id="filmModalMeta" style="margin-bottom:8px;">Tahun &amp; Kategori</div>
+            <p id="filmModalSynopsis" style="font-size:0.89rem;color:var(--muted);line-height:1.65;"></p>
+          </div>
+        </div>
+
+        <div class="film-tab-bar" id="filmTabBar" style="display:none;">
+          <button type="button" class="film-tab-btn active" data-film-tab="trailer" onclick="switchFilmModalTab('trailer')">▶ Trailer Video</button>
+          <button type="button" class="film-tab-btn" data-film-tab="story" onclick="switchFilmModalTab('story')">📖 Alur Cerita &amp; Adegan Kunci</button>
+          <button type="button" class="film-tab-btn" data-film-tab="music" onclick="switchFilmModalTab('music')">🎬 Tema &amp; Pesan di Film</button>
+        </div>
+
+        <div id="filmPanelTrailer" class="film-panel active">
+          <div id="videoPlayerWrap" style="position:relative;width:100%;aspect-ratio:16/9;background:#090d16;overflow:hidden;border-radius:14px;border:1px solid var(--border);">
+            <video id="localVideoPlayer" controls playsinline style="width:100%;height:100%;display:none;background:#090d16;"></video>
+            <iframe class="video-frame" id="videoFrame" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen style="width:100%;height:100%;border:0;display:block;"></iframe>
+          </div>
+          <div style="display:flex;justify-content:flex-end;align-items:center;gap:10px;padding-top:12px;">
+            <a id="videoExternalLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" style="display:none;">↗ Buka di YouTube</a>
+          </div>
+        </div>
+
+        <div id="filmPanelStory" class="film-panel">
+          <div class="song-info-card">
+            <h4>Alur Cerita Per Babak</h4>
+            <ul class="lyric-line-list" id="filmModalStoryList"></ul>
+          </div>
+        </div>
+
+        <div id="filmPanelMusic" class="film-panel">
+          <div class="song-info-card">
+            <h4>Tema Film &amp; Pesan di Film</h4>
+            <p id="filmModalMusicDesc" style="margin-bottom:10px;"></p>
+            <ul class="lyric-line-list" id="filmModalThemesList"></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="song-modal" id="songModal" role="dialog" aria-modal="true" aria-labelledby="songModalTitle" onclick="if(event.target===this) closeSongModal()">
+    <div class="song-modal-box">
+      <div class="song-modal-head">
+        <strong id="songModalTitle">Now Playing • Spotify</strong>
+        <button type="button" class="close-modal" onclick="closeSongModal()">✕ Tutup</button>
+      </div>
+      <div class="song-modal-body">
+        <div class="spotify-hero-card">
+          <div class="spotify-np-header">
+            <span class="spotify-brand-pill">● SPOTIFY NOW PLAYING</span>
+            <span class="spotify-tag" id="songModalYearBadge">Rilis &amp; Album</span>
+          </div>
+
+          <div class="spotify-np-main">
+            <img id="songModalCover" src="" alt="" class="spotify-np-cover" />
+            <div class="spotify-np-meta">
+              <div class="spotify-np-kicker">Sedang Diputar / Dipilih</div>
+              <div class="spotify-np-title" id="songModalHeading">Judul Lagu</div>
+              <div class="spotify-np-artist" id="songModalSub">Penyanyi</div>
+              <div class="spotify-np-badges">
+                <span class="spotify-tag">Mode Lirik &amp; Makna</span>
+                <span class="spotify-tag">Playlist Nizom</span>
+              </div>
+            </div>
+          </div>
+
+          <iframe
+            id="songSpotifyEmbed"
+            class="spotify-embed-frame"
+            allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+            loading="lazy"
+          ></iframe>
+        </div>
+
+        <div class="spotify-lyrics-panel">
+          <div class="spotify-lyrics-head">
+            <h4>Lirik &amp; Makna Per Bagian (Spotify Lyrics View)</h4>
+            <span class="spotify-tag">Ringkasan Lirik &amp; Nuansa</span>
+          </div>
+          <p style="font-size:0.84rem;color:var(--muted);margin-bottom:4px;">
+            Ringkasan alur bagian lagu beserta inti makna lirik dan suasana emosinya:
+          </p>
+          <ul class="lyric-line-list" id="songModalLyrics"></ul>
+        </div>
+
+        <div class="song-info-card">
+          <h4>Asal Usul &amp; Cerita Lagu</h4>
+          <p id="songModalOrigin"></p>
+        </div>
+
+        <div class="song-modal-footer-actions">
+          <button type="button" id="songModalRestartBtn" class="btn btn-secondary">Mulai dari Awal</button>
+          <a id="songModalSpotifyBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-spotify">Buka di Spotify</a>
+          <button type="button" id="songModalCopyBtn" class="btn btn-secondary">Salin Link Lagu</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <div class="song-modal" id="charModal" role="dialog" aria-modal="true" aria-labelledby="charModalTitle" onclick="if(event.target===this) closeCharacterModal()">
+    <div class="song-modal-box">
+      <div class="song-modal-head">
+        <strong id="charModalTitle">Detail Karakter</strong>
+        <button type="button" class="close-modal" onclick="closeCharacterModal()">✕ Tutup</button>
+      </div>
+      <div class="song-modal-body">
+        <div class="spotify-stage" style="background:linear-gradient(145deg, rgba(86, 146, 248, 0.16), var(--surface-soft));">
+          <div class="spotify-stage-top">
+            <img id="charModalCover" src="" alt="" class="spotify-stage-cover" style="object-position:top center;" />
+            <div>
+              <div class="spotify-stage-kicker" style="color:var(--accent);">Profil Karakter • Marvel</div>
+              <div class="spotify-stage-title" id="charModalHeading">Nama Karakter</div>
+              <div class="spotify-stage-artist" id="charModalSub">Identitas &amp; Debut</div>
+            </div>
+          </div>
+          <div style="margin-top:4px;">
+            <div style="font-size:0.78rem;font-weight:700;color:var(--muted);margin-bottom:8px;">Galeri Foto Karakter — pilih foto untuk memperbarui tampilan utama</div>
+            <div id="charGalleryGrid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:12px;"></div>
+</div>
+        </div>
+
+        <div class="song-info-card">
+          <h4>Asal Usul &amp; Latar Belakang</h4>
+          <p id="charModalOrigin"></p>
+        </div>
+
+        <div class="song-info-card">
+          <h4>Alur Cerita &amp; Peran Penting</h4>
+          <ul class="lyric-breakdown-list" id="charModalArc"></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <button class="top-btn" id="topBtn" type="button" aria-label="Kembali ke atas">↑</button>
+  <div class="toast" id="toast">Tersalin</div>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Scroll progress bar & active nav link
+    const scrollProgress = document.getElementById('scrollProgress');
+    const sections = document.querySelectorAll('main section[id]');
+    const navItems = document.querySelectorAll('.nav-links a[href^="#"]');
+
+    window.addEventListener('scroll', () => {
+      const scrollTop = window.scrollY;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+      scrollProgress.style.width = `${progress}%`;
+
+      document.getElementById('topBtn').classList.toggle('show', scrollTop > 280);
+
+      let currentId = '';
+      sections.forEach((sec) => {
+        const top = sec.offsetTop - 110;
+        if (scrollTop >= top) {
+          currentId = sec.getAttribute('id');
+        }
+      });
+
+      navItems.forEach((link) => {
+        const href = link.getAttribute('href').slice(1);
+        link.classList.toggle('active', href === currentId);
+      });
+    });
+
+    // Menu mobile
+    const menuBtn = document.getElementById('menuBtn');
+    const navLinks = document.getElementById('navLinks');
+    menuBtn.addEventListener('click', () => navLinks.classList.toggle('open'));
+    navLinks.querySelectorAll('a').forEach((link) => link.addEventListener('click', () => navLinks.classList.remove('open')));
+
+    // Mode gelap / terang (default: gelap lembut)
+    const themeBtn = document.getElementById('themeBtn');
+    const savedTheme = localStorage.getItem('nizom-theme');
+    if (savedTheme === 'light') {
+      document.documentElement.removeAttribute('data-theme');
+      themeBtn.textContent = '☾ Mode Gelap';
+    } else {
+      document.documentElement.setAttribute('data-theme', 'dark');
+      themeBtn.textContent = '☀ Mode Terang';
+    }
+    themeBtn.addEventListener('click', () => {
+      const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      if (isDark) {
+        document.documentElement.removeAttribute('data-theme');
+        themeBtn.textContent = '☾ Mode Gelap';
+        localStorage.setItem('nizom-theme', 'light');
+      } else {
+        document.documentElement.setAttribute('data-theme', 'dark');
+        themeBtn.textContent = '☀ Mode Terang';
+        localStorage.setItem('nizom-theme', 'dark');
+      }
+    });
+
+    // Animasi muncul saat di-scroll
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+    document.querySelectorAll('.reveal').forEach((el) => observer.observe(el));
+
+    // Pencarian lagu favorit
+    const songSearch = document.getElementById('songSearch');
+    const songCards = document.querySelectorAll('#songGrid .media-card');
+    const songCount = document.getElementById('songCount');
+    const songEmptyState = document.getElementById('songEmptyState');
+    songSearch.addEventListener('input', () => {
+      const keyword = songSearch.value.trim().toLowerCase();
+      let visibleCount = 0;
+      songCards.forEach((card) => {
+        const match = !keyword || (card.getAttribute('data-search') || '').includes(keyword);
+        card.classList.toggle('hidden', !match);
+        if (match) visibleCount += 1;
+      });
+      songCount.textContent = `Menampilkan ${visibleCount} dari ${songCards.length} lagu`;
+      if (songEmptyState) {
+        songEmptyState.classList.toggle('show', visibleCount === 0);
+      }
+    });
+
+    // Tombol geser kiri / kanan pada kartu lagu
+    const songCarousel = document.getElementById('songGrid');
+    document.getElementById('slideSongLeft')?.addEventListener('click', () => songCarousel.scrollBy({ left: -260, behavior: 'smooth' }));
+    document.getElementById('slideSongRight')?.addEventListener('click', () => songCarousel.scrollBy({ left: 260, behavior: 'smooth' }));
+
+    // Filter kategori bagian Marvel
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const mcuGroups = document.querySelectorAll('.mcu-group');
+    filterBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const selected = btn.getAttribute('data-filter');
+        filterBtns.forEach((b) => b.classList.toggle('active', b === btn));
+        mcuGroups.forEach((group) => {
+          const cat = group.getAttribute('data-category');
+          group.classList.toggle('hidden', selected !== 'all' && selected !== cat);
+        });
+      });
+    });
+
+    const SONGS_CATALOG = [
+      {
+            "num": "01",
+            "title": "Am I Bothering You?",
+            "artist": "Reality Club",
+            "spotify_url": "https://open.spotify.com/track/4XEJR0jb29elGda86cL0IK?si=2b5174cdf7854754",
+            "track_id": "4XEJR0jb29elGda86cL0IK",
+            "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a7/0c/03/a70c0335-d4ee-2bca-a724-d605508a4457/23UMGIM51089.rgb.jpg/600x600bb.webp",
+            "fallback": "RC",
+            "year_info": "2023 • Album: Reality Club Presents...",
+            "origin_story": "Dirilis oleh band indie rock/pop asal Jakarta, Reality Club, dalam album studio ketiga mereka yang bertajuk 'Reality Club Presents...' (2023). Lagu ini lahir dari rasa sungkan dan pikiran berlebih seseorang ketika khawatir kehadirannya justru mengganggu kenyamanan orang yang ia sayangi.",
+            "lyric_notes": [
+                  {
+                        "part": "Bait Awal (Verse)",
+                        "mood": "Pembuka & Suasana",
+                        "summary": "Inti lirik bait awal (verse) pada lagu 'Am I Bothering You?' (Reality Club)",
+                        "detail": "Membuka cerita dengan keraguan batin dan sikap hati-hati saat mencoba memulai obrolan."
+                  },
+                  {
+                        "part": "Chorus / Refrein",
+                        "mood": "Inti Emosi & Pesan",
+                        "summary": "Inti lirik chorus / refrein pada lagu 'Am I Bothering You?' (Reality Club)",
+                        "detail": "Mengungkapkan pertanyaan inti mengenai apakah perhatian dan sapaan kecilnya justru terasa merepotkan."
+                  },
+                  {
+                        "part": "Penutup (Outro)",
+                        "mood": "Penutup & Kesan",
+                        "summary": "Inti lirik penutup (outro) pada lagu 'Am I Bothering You?' (Reality Club)",
+                        "detail": "Menyisakan suasana lembut dan jujur yang dekat dengan perasaan canggung dalam sebuah hubungan."
+                  }
+            ]
+      },
+      {
+            "num": "02",
+            "title": "Magnolia",
+            "artist": "Magnolia Celebration",
+            "spotify_url": "https://open.spotify.com/track/3JkDuxcnIzBUngCk6peKZi?si=6ee4a2c715724142",
+            "track_id": "3JkDuxcnIzBUngCk6peKZi",
+            "cover": "https://i.scdn.co/image/ab67616d0000b273a1747c65e8a8dffde09ab201",
+            "fallback": "MC",
+            "year_info": "Pop Hangat • Magnolia Celebration",
+            "origin_story": "Lagu yang menghadirkan suasana hangat dan reflektif dengan alunan melodi yang tenang. Judul 'Magnolia' digunakan sebagai simbol keindahan, ketenangan, dan kenangan yang berkesan.",
+            "lyric_notes": [
+                  {
+                        "part": "Bait Pembuka",
+                        "mood": "Pembuka & Suasana",
+                        "summary": "Inti lirik bait pembuka pada lagu 'Magnolia' (Magnolia Celebration)",
+                        "detail": "Membangun suasana santai dan hangat seolah mengenang kembali momen yang menyenangkan."
+                  },
+                  {
+                        "part": "Bagian Utama (Chorus)",
+                        "mood": "Inti Emosi & Pesan",
+                        "summary": "Inti lirik bagian utama (chorus) pada lagu 'Magnolia' (Magnolia Celebration)",
+                        "detail": "Menonjolkan nuansa syukur dan kekaguman yang mengalir dengan tenang."
+                  },
+                  {
+                        "part": "Penutup",
+                        "mood": "Penutup & Kesan",
+                        "summary": "Inti lirik penutup pada lagu 'Magnolia' (Magnolia Celebration)",
+                        "detail": "Memberikan kesan damai yang cocok didengarkan saat waktu santai."
+                  }
+            ]
+      },
+      {
+            "num": "03",
+            "title": "Tahta Hatiku #Pendampingmu",
+            "artist": "Fajar Noor",
+            "spotify_url": "https://open.spotify.com/track/4m1rVxDrvVEsQlN7qw8WV2?si=8552d56c1caf4a8b",
+            "track_id": "4m1rVxDrvVEsQlN7qw8WV2",
+            "cover": "https://images.genius.com/204431509a2dbf1caaed16c6f97b8bc9.1000x1000x1.png",
+            "fallback": "FN",
+            "year_info": "Pop Balada Indonesia • Fajar Noor",
+            "origin_story": "Lagu pop balada yang dibawakan oleh Fajar Noor dengan penghayatan vokal yang emosional. Judulnya menegaskan tema kesetiaan dan keinginan untuk selalu menjadi pendamping terbaik bagi orang yang dicintai.",
+            "lyric_notes": [
+                  {
+                        "part": "Bait Awal",
+                        "mood": "Pembuka & Suasana",
+                        "summary": "Inti lirik bait awal pada lagu 'Tahta Hatiku #Pendampingmu' (Fajar Noor)",
+                        "detail": "Menyampaikan ketulusan perasaan dan tempat istimewa seseorang di dalam hati."
+                  },
+                  {
+                        "part": "Chorus / Refrein",
+                        "mood": "Inti Emosi & Pesan",
+                        "summary": "Inti lirik chorus / refrein pada lagu 'Tahta Hatiku #Pendampingmu' (Fajar Noor)",
+                        "detail": "Menguatkan pesan komitmen untuk selalu menemani dalam berbagai keadaan."
+                  },
+                  {
+                        "part": "Penutup",
+                        "mood": "Penutup & Kesan",
+                        "summary": "Inti lirik penutup pada lagu 'Tahta Hatiku #Pendampingmu' (Fajar Noor)",
+                        "detail": "Ditutup dengan nada penuh harap dan keteguhan hati."
+                  }
+            ]
+      },
+      {
+            "num": "04",
+            "title": "Dekat di Hati",
+            "artist": "RAN",
+            "spotify_url": "https://open.spotify.com/track/0owU9W5gPsJEcwAmMjzomy?si=e3be3e3bd3c2459d",
+            "track_id": "0owU9W5gPsJEcwAmMjzomy",
+            "cover": "https://i.scdn.co/image/ab67616d0000b27363c18c58392610c8303246e6",
+            "fallback": "RAN",
+            "year_info": "2013 • Album: Hari Baru",
+            "origin_story": "Salah satu lagu paling dikenal dari trio RAN (Rayi, Asta, dan Nino) yang termuat dalam album 'Hari Baru' (2013). Lagu ini mengangkat kisah hubungan jarak jauh yang tetap terasa hangat berkat rasa percaya dan kerinduan.",
+            "lyric_notes": [
+                  {
+                        "part": "Bait Awal",
+                        "mood": "Pembuka & Suasana",
+                        "summary": "Inti lirik bait awal pada lagu 'Dekat di Hati' (RAN)",
+                        "detail": "Menggambarkan keterpisahan jarak dan waktu antara dua orang yang saling peduli."
+                  },
+                  {
+                        "part": "Chorus / Refrein",
+                        "mood": "Inti Emosi & Pesan",
+                        "summary": "Inti lirik chorus / refrein pada lagu 'Dekat di Hati' (RAN)",
+                        "detail": "Menekankan pesan utama bahwa jarak fisik tidak menghalangi kedekatan di dalam hati."
+                  },
+                  {
+                        "part": "Penutup",
+                        "mood": "Penutup & Kesan",
+                        "summary": "Inti lirik penutup pada lagu 'Dekat di Hati' (RAN)",
+                        "detail": "Tetap ringan, manis, dan menenangkan dari awal hingga akhir lagu."
+                  }
+            ]
+      },
+      {
+            "num": "05",
+            "title": "Titik Nadir",
+            "artist": "Kahitna feat. Monita Tahalea",
+            "spotify_url": "https://open.spotify.com/track/52m690jqpxP1tHHkRNdl5p?si=3b89a8627d88412b",
+            "track_id": "52m690jqpxP1tHHkRNdl5p",
+            "cover": "https://musica.id/wordpress/wp-content/uploads/2026/01/Cover-ArtworkTitik-Nadir-Kahitna-ft-Monita-Tahalea-1-Large.jpeg",
+            "fallback": "KH",
+            "year_info": "Kolaborasi Pop • Kahitna & Monita Tahalea",
+            "origin_story": "Kolaborasi antara grup musik Kahitna dan penyanyi Monita Tahalea. Istilah 'titik nadir' menggambarkan fase terendah atau momen paling rapuh yang dialami seseorang dalam perjalanan emosinya.",
+            "lyric_notes": [
+                  {
+                        "part": "Bait Pembuka",
+                        "mood": "Pembuka & Suasana",
+                        "summary": "Inti lirik bait pembuka pada lagu 'Titik Nadir' (Kahitna feat. Monita Tahalea)",
+                        "detail": "Menghadirkan suasana perenungan ketika berada pada kondisi perasaan yang paling dalam."
+                  },
+                  {
+                        "part": "Perpaduan Vokal",
+                        "mood": "Inti Emosi & Pesan",
+                        "summary": "Inti lirik perpaduan vokal pada lagu 'Titik Nadir' (Kahitna feat. Monita Tahalea)",
+                        "detail": "Harmoni vokal mempertegas kejujuran dan kerentanan dalam alur cerita lagu."
+                  },
+                  {
+                        "part": "Penutup",
+                        "mood": "Penutup & Kesan",
+                        "summary": "Inti lirik penutup pada lagu 'Titik Nadir' (Kahitna feat. Monita Tahalea)",
+                        "detail": "Memberi ruang refleksi untuk menerima kenyataan dan melangkah kembali."
+                  }
+            ]
+      },
+      {
+            "num": "06",
+            "title": "Mantan Terindah",
+            "artist": "Kahitna",
+            "spotify_url": "https://open.spotify.com/track/5cCZ0z71pleBJTPLrHCfNx?si=7dd95a32cee54724",
+            "track_id": "5cCZ0z71pleBJTPLrHCfNx",
+            "cover": "https://i.scdn.co/image/ab67616d0000b273c657a717d8957efe80692cb5",
+            "fallback": "KH",
+            "year_info": "2010 • Album: Lebih Dari Sekedar Cantik",
+            "origin_story": "Lagu karya Yovie Widianto yang dibawakan Kahitna dalam album 'Lebih Dari Sekedar Cantik' (2010). Alih-alih bernada penuh penyesalan, lagu ini justru mengenang kisah masa lalu dengan rasa hormat dan kehangatan.",
+            "lyric_notes": [
+                  {
+                        "part": "Bait Awal",
+                        "mood": "Pembuka & Suasana",
+                        "summary": "Inti lirik bait awal pada lagu 'Mantan Terindah' (Kahitna)",
+                        "detail": "Mengajak pendengar mengingat kembali kenangan manis yang pernah dilalui bersama."
+                  },
+                  {
+                        "part": "Chorus / Refrein",
+                        "mood": "Inti Emosi & Pesan",
+                        "summary": "Inti lirik chorus / refrein pada lagu 'Mantan Terindah' (Kahitna)",
+                        "detail": "Menegaskan kesan mendalam yang membuat sosok masa lalu tetap dikenang dengan baik."
+                  },
+                  {
+                        "part": "Penutup",
+                        "mood": "Penutup & Kesan",
+                        "summary": "Inti lirik penutup pada lagu 'Mantan Terindah' (Kahitna)",
+                        "detail": "Menyisakan rasa nostalgia yang puitis dan hangat."
+                  }
+            ]
+      },
+      {
+            "num": "07",
+            "title": "Mr. Perfectly Fine",
+            "artist": "Taylor Swift",
+            "spotify_url": "https://open.spotify.com/track/7l2tmgUhV7Y2aJHjiszifg?si=07cb499070bb4c0c",
+            "track_id": "7l2tmgUhV7Y2aJHjiszifg",
+            "cover": "https://i.scdn.co/image/ab67616d0000b27345731927c3396bb4c0276543",
+            "fallback": "TS",
+            "year_info": "2021 • Fearless (Taylor's Version) — From the Vault",
+            "origin_story": "Lagu ciptaan Taylor Swift yang awalnya ditulis pada 2008 untuk era album Fearless, lalu dirilis secara resmi pada 2021 sebagai lagu 'From the Vault' dalam 'Fearless (Taylor's Version)'. Aransemennya ceria namun liriknya berisi sindiran halus.",
+            "lyric_notes": [
+                  {
+                        "part": "Bait Awal",
+                        "mood": "Pembuka & Suasana",
+                        "summary": "Inti lirik bait awal pada lagu 'Mr. Perfectly Fine' (Taylor Swift)",
+                        "detail": "Menyoroti perbedaan antara perasaan patah hati yang tersisa dan sikap santai pihak lain."
+                  },
+                  {
+                        "part": "Chorus / Refrein",
+                        "mood": "Inti Emosi & Pesan",
+                        "summary": "Inti lirik chorus / refrein pada lagu 'Mr. Perfectly Fine' (Taylor Swift)",
+                        "detail": "Menyindir julukan 'Mr. Perfectly Fine' dengan melodi yang berenergi dan mudah diingat."
+                  },
+                  {
+                        "part": "Bridge & Penutup",
+                        "mood": "Penutup & Kesan",
+                        "summary": "Inti lirik bridge & penutup pada lagu 'Mr. Perfectly Fine' (Taylor Swift)",
+                        "detail": "Menaikkan emosi cerita sebelum diakhiri dengan nada tegas."
+                  }
+            ]
+      },
+      {
+            "num": "08",
+            "title": "Payphone",
+            "artist": "Maroon 5",
+            "spotify_url": "https://open.spotify.com/track/1Yg5ZRctvs3yj5EDUJVsVh?si=4dee276444e14250",
+            "track_id": "1Yg5ZRctvs3yj5EDUJVsVh",
+            "cover": "https://i.scdn.co/image/ab67616d0000b273e4911247a197be8e377c321a",
+            "fallback": "M5",
+            "year_info": "2012 • Album: Overexposed",
+            "origin_story": "Single utama dari album keempat Maroon 5, 'Overexposed' (2012). Lagu ini menggunakan gambaran telepon umum (payphone) sebagai kiasan usaha menghubungi kembali kenangan dan harapan setelah sebuah hubungan berakhir.",
+            "lyric_notes": [
+                  {
+                        "part": "Bait Awal",
+                        "mood": "Pembuka & Suasana",
+                        "summary": "Inti lirik bait awal pada lagu 'Payphone' (Maroon 5)",
+                        "detail": "Menggambarkan kenyataan yang tidak sesuai dengan rencana awal."
+                  },
+                  {
+                        "part": "Chorus / Refrein",
+                        "mood": "Inti Emosi & Pesan",
+                        "summary": "Inti lirik chorus / refrein pada lagu 'Payphone' (Maroon 5)",
+                        "detail": "Menampilkan rasa kecewa sekaligus kerinduan yang dikemas dalam melodi pop yang kuat."
+                  },
+                  {
+                        "part": "Penutup",
+                        "mood": "Penutup & Kesan",
+                        "summary": "Inti lirik penutup pada lagu 'Payphone' (Maroon 5)",
+                        "detail": "Dipertahankan tetap enerjik hingga akhir trek."
+                  }
+            ]
+      },
+      {
+            "num": "09",
+            "title": "Soulmate",
+            "artist": "Kahitna",
+            "spotify_url": "https://open.spotify.com/track/1rwGbGLDE0AkaH1UgUbufL?si=4fa5060af04647ba",
+            "track_id": "1rwGbGLDE0AkaH1UgUbufL",
+            "cover": "https://i.scdn.co/image/ab67616d0000b2738d1fbd72d38a1008018d6c09",
+            "fallback": "KH",
+            "year_info": "2006 • Album: Soulmate",
+            "origin_story": "Lagu utama dari album 'Soulmate' (2006) milik Kahitna. Lagu ini bercerita tentang keyakinan dan rasa nyaman saat menemukan seseorang yang terasa sejalan dan saling melengkapi.",
+            "lyric_notes": [
+                  {
+                        "part": "Bait Pembuka",
+                        "mood": "Pembuka & Suasana",
+                        "summary": "Inti lirik bait pembuka pada lagu 'Soulmate' (Kahitna)",
+                        "detail": "Menceritakan perasaan kagum dan kecocokan yang tumbuh perlahan."
+                  },
+                  {
+                        "part": "Chorus / Refrein",
+                        "mood": "Inti Emosi & Pesan",
+                        "summary": "Inti lirik chorus / refrein pada lagu 'Soulmate' (Kahitna)",
+                        "detail": "Menekankan makna ikatan batin yang terasa tepat."
+                  },
+                  {
+                        "part": "Penutup",
+                        "mood": "Penutup & Kesan",
+                        "summary": "Inti lirik penutup pada lagu 'Soulmate' (Kahitna)",
+                        "detail": "Ditutup dengan harmoni musik khas Kahitna yang hangat."
+                  }
+            ]
+      },
+      {
+            "num": "10",
+            "title": "The Man Who Can't Be Moved",
+            "artist": "The Script",
+            "spotify_url": "https://open.spotify.com/track/3nqqDo8CcCLke3ZoTgiOKf?si=378c009b6fc54c9f",
+            "track_id": "3nqqDo8CcCLke3ZoTgiOKf",
+            "cover": "https://i.scdn.co/image/ab67616d0000b273f33a9f529c12f79b116eb218",
+            "fallback": "SC",
+            "year_info": "2008 • Album: The Script",
+            "origin_story": "Single populer dari band asal Dublin, Irlandia, The Script, yang termuat dalam album debut mereka (2008). Lagunya mengangkat kisah seseorang yang tetap bertahan di satu tempat demi berharap bisa bertemu kembali dengan orang yang ia tunggu.",
+            "lyric_notes": [
+                  {
+                        "part": "Bait Awal",
+                        "mood": "Pembuka & Suasana",
+                        "summary": "Inti lirik bait awal pada lagu 'The Man Who Can't Be Moved' (The Script)",
+                        "detail": "Menggambarkan keteguhan sederhana yang tidak berubah meski waktu terus berjalan."
+                  },
+                  {
+                        "part": "Chorus / Refrein",
+                        "mood": "Inti Emosi & Pesan",
+                        "summary": "Inti lirik chorus / refrein pada lagu 'The Man Who Can't Be Moved' (The Script)",
+                        "detail": "Menjadi puncak emosi tentang kesetiaan dan penantian panjang."
+                  },
+                  {
+                        "part": "Penutup",
+                        "mood": "Penutup & Kesan",
+                        "summary": "Inti lirik penutup pada lagu 'The Man Who Can't Be Moved' (The Script)",
+                        "detail": "Menyisakan kesan melodramatis yang kuat."
+                  }
+            ]
+      },
+      {
+            "num": "11",
+            "title": "Apalah (Arti Menunggu)",
+            "artist": "Raisa",
+            "spotify_url": "https://open.spotify.com/track/6iBuCdHWsIJ3qCDs50w2lS?si=a26a044751b34b39",
+            "track_id": "6iBuCdHWsIJ3qCDs50w2lS",
+            "cover": "https://i.scdn.co/image/ab67616d0000b273b3c45d431f9a3f057b511b25",
+            "fallback": "RS",
+            "year_info": "2011 • Album: Raisa",
+            "origin_story": "Salah satu lagu populer dari album debut Raisa (2011). Lagu ini menggambarkan kegelisahan seseorang yang bertanya-tanya apakah penantiannya selama ini masih memiliki arah dan kepastian.",
+            "lyric_notes": [
+                  {
+                        "part": "Bait Awal",
+                        "mood": "Pembuka & Suasana",
+                        "summary": "Inti lirik bait awal pada lagu 'Apalah (Arti Menunggu)' (Raisa)",
+                        "detail": "Menunjukkan rasa lelah dan bimbang saat menunggu tanpa kabar pasti."
+                  },
+                  {
+                        "part": "Chorus / Refrein",
+                        "mood": "Inti Emosi & Pesan",
+                        "summary": "Inti lirik chorus / refrein pada lagu 'Apalah (Arti Menunggu)' (Raisa)",
+                        "detail": "Menyuarakan pertanyaan inti tentang arti waktu yang dihabiskan untuk menunggu."
+                  },
+                  {
+                        "part": "Penutup",
+                        "mood": "Penutup & Kesan",
+                        "summary": "Inti lirik penutup pada lagu 'Apalah (Arti Menunggu)' (Raisa)",
+                        "detail": "Dibalut karakter vokal Raisa yang lembut namun tegas."
+                  }
+            ]
+      },
+      {
+            "num": "12",
+            "title": "Pelangi",
+            "artist": "HIVI!",
+            "spotify_url": "https://open.spotify.com/track/3ZwqWrRpylU9nfy99qwKdR?si=08b839ecc16c4c70",
+            "track_id": "3ZwqWrRpylU9nfy99qwKdR",
+            "cover": "https://images.genius.com/af8011000e208a9c97ce589084fa4b26.1000x1000x1.png",
+            "fallback": "HV",
+            "year_info": "2016 • Album: Kereta Kencan",
+            "origin_story": "Lagu dari grup pop Indonesia HIVI! dalam album kedua mereka, 'Kereta Kencan' (2016). Melalui warna musik yang ceria, lagu ini memaknai hadirnya seseorang seperti pelangi yang membawa semangat baru.",
+            "lyric_notes": [
+                  {
+                        "part": "Bait Awal",
+                        "mood": "Pembuka & Suasana",
+                        "summary": "Inti lirik bait awal pada lagu 'Pelangi' (HIVI!)",
+                        "detail": "Membangun suasana cerah dan optimis."
+                  },
+                  {
+                        "part": "Chorus / Refrein",
+                        "mood": "Inti Emosi & Pesan",
+                        "summary": "Inti lirik chorus / refrein pada lagu 'Pelangi' (HIVI!)",
+                        "detail": "Menghadirkan nuansa ceria dan rasa bahagia yang ringan."
+                  },
+                  {
+                        "part": "Penutup",
+                        "mood": "Penutup & Kesan",
+                        "summary": "Inti lirik penutup pada lagu 'Pelangi' (HIVI!)",
+                        "detail": "Ditutup dengan irama segar yang membangkitkan suasana hati."
+                  }
+            ]
+      },
+      {
+            "num": "13",
+            "title": "Firasat",
+            "artist": "Marcell",
+            "spotify_url": "https://open.spotify.com/track/3cHjFfvxo7ZIz9Px32V9aA?si=d79ac22096c94ef2",
+            "track_id": "3cHjFfvxo7ZIz9Px32V9aA",
+            "cover": "https://i.scdn.co/image/ab67616d0000b273df28df674016bb665fec81ef",
+            "fallback": "MS",
+            "year_info": "2003 • Album: Marcell",
+            "origin_story": "Lagu pop balada yang dipopulerkan Marcell Siahaan dari album debutnya (2003). Lagu ini menceritakan kuatnya intuisi atau firasat hati ketika merasakan tanda-tanda perpisahan.",
+            "lyric_notes": [
+                  {
+                        "part": "Bait Awal",
+                        "mood": "Pembuka & Suasana",
+                        "summary": "Inti lirik bait awal pada lagu 'Firasat' (Marcell)",
+                        "detail": "Menggambarkan perasaan janggal yang dirasakan sebelum kenyataan terjadi."
+                  },
+                  {
+                        "part": "Chorus / Refrein",
+                        "mood": "Inti Emosi & Pesan",
+                        "summary": "Inti lirik chorus / refrein pada lagu 'Firasat' (Marcell)",
+                        "detail": "Menekankan firasat hati yang sulit dihindari."
+                  },
+                  {
+                        "part": "Penutup",
+                        "mood": "Penutup & Kesan",
+                        "summary": "Inti lirik penutup pada lagu 'Firasat' (Marcell)",
+                        "detail": "Diakhiri dengan penghayatan vokal yang tenang dan dalam."
+                  }
+            ]
+      },
+      {
+            "num": "14",
+            "title": "Stupid Song",
+            "artist": "Olivia Rodrigo",
+            "spotify_url": "https://open.spotify.com/track/4LfCY65LvojKjWEnU7fNN4?si=69f488e8b6fa4da9",
+            "track_id": "4LfCY65LvojKjWEnU7fNN4",
+            "cover": "https://i.scdn.co/image/ab67616d0000b2738f28ce4c1d4fcc0bda32b452",
+            "fallback": "OR",
+            "year_info": "Pop Modern • Olivia Rodrigo",
+            "origin_story": "Lagu bernuansa pop modern yang menampilkan gaya bertutur jujur dan spontan tentang perasaan suka atau pikiran yang sulit dikendalikan.",
+            "lyric_notes": [
+                  {
+                        "part": "Bait Awal",
+                        "mood": "Pembuka & Suasana",
+                        "summary": "Inti lirik bait awal pada lagu 'Stupid Song' (Olivia Rodrigo)",
+                        "detail": "Menunjukkan pengakuan jujur atas perasaan yang datang tiba-tiba."
+                  },
+                  {
+                        "part": "Chorus / Refrein",
+                        "mood": "Inti Emosi & Pesan",
+                        "summary": "Inti lirik chorus / refrein pada lagu 'Stupid Song' (Olivia Rodrigo)",
+                        "detail": "Menggambarkan bagaimana emosi sering kali mengalahkan logika sehari-hari."
+                  },
+                  {
+                        "part": "Penutup",
+                        "mood": "Penutup & Kesan",
+                        "summary": "Inti lirik penutup pada lagu 'Stupid Song' (Olivia Rodrigo)",
+                        "detail": "Tetap ekspresif dan terasa dekat dengan keseharian anak muda."
+                  }
+            ]
+      },
+      {
+            "num": "15",
+            "title": "Somebody's Pleasure (Extended Version)",
+            "artist": "Aziz Hedra",
+            "spotify_url": "https://open.spotify.com/track/4y5HTa0xfMGORsMhy26n3X?si=11d2ff26a02343af",
+            "track_id": "4y5HTa0xfMGORsMhy26n3X",
+            "cover": "https://i.scdn.co/image/ab67616d0000b273f5faa0210ef1e0aa62a351d4",
+            "fallback": "AH",
+            "year_info": "2023 • Extended Version • Aziz Hedra",
+            "origin_story": "Versi diperpanjang dari lagu populer Aziz Hedra yang dirilis pada 2023. Durasi tambahan ini memberi ruang lebih panjang bagi aransemen musik untuk memperkuat rasa sedih dalam alur lagunya.",
+            "lyric_notes": [
+                  {
+                        "part": "Bait Awal",
+                        "mood": "Pembuka & Suasana",
+                        "summary": "Inti lirik bait awal pada lagu 'Somebody's Pleasure (Extended Version)' (Aziz Hedra)",
+                        "detail": "Menceritakan ketulusan dan kesetiaan yang justru tidak berbalas setimpal."
+                  },
+                  {
+                        "part": "Chorus / Refrein",
+                        "mood": "Inti Emosi & Pesan",
+                        "summary": "Inti lirik chorus / refrein pada lagu 'Somebody's Pleasure (Extended Version)' (Aziz Hedra)",
+                        "detail": "Menyoroti kesadaran pahit ketika perhatian seseorang tidak dihargai dengan semestinya."
+                  },
+                  {
+                        "part": "Bagian Extended",
+                        "mood": "Penutup & Kesan",
+                        "summary": "Inti lirik bagian extended pada lagu 'Somebody's Pleasure (Extended Version)' (Aziz Hedra)",
+                        "detail": "Menambah ruang refleksi emosional sebelum lagu perlahan berakhir."
+                  }
+            ]
+      },
+      {
+            "num": "16",
+            "title": "Somebody's Pleasure",
+            "artist": "Aziz Hedra",
+            "spotify_url": "https://open.spotify.com/track/0hJnGB29A4dkZ9zND9jUTj?si=1be6be6b8f1849d1",
+            "track_id": "0hJnGB29A4dkZ9zND9jUTj",
+            "cover": "https://i.scdn.co/image/ab67616d0000b273ce3c658e212e70529ba47676",
+            "fallback": "AH",
+            "year_info": "2023 • Debut Single • Aziz Hedra",
+            "origin_story": "Single debut Aziz Hedra (2023) yang meraih perhatian luas di berbagai platform streaming. Lagu ini mengangkat tema hubungan sepihak di mana seseorang merasa hanya dibutuhkan pada saat tertentu saja.",
+            "lyric_notes": [
+                  {
+                        "part": "Bait Awal",
+                        "mood": "Pembuka & Suasana",
+                        "summary": "Inti lirik bait awal pada lagu 'Somebody's Pleasure' (Aziz Hedra)",
+                        "detail": "Menggambarkan usaha dan perhatian yang diberikan dengan sepenuh hati."
+                  },
+                  {
+                        "part": "Chorus / Refrein",
+                        "mood": "Inti Emosi & Pesan",
+                        "summary": "Inti lirik chorus / refrein pada lagu 'Somebody's Pleasure' (Aziz Hedra)",
+                        "detail": "Menegaskan rasa kecewa saat menyadari perasaan hanya menjadi kesenangan sesaat pihak lain."
+                  },
+                  {
+                        "part": "Penutup",
+                        "mood": "Penutup & Kesan",
+                        "summary": "Inti lirik penutup pada lagu 'Somebody's Pleasure' (Aziz Hedra)",
+                        "detail": "Ditutup dengan nuansa sendu yang membekas."
+                  }
+            ]
+      },
+      {
+            "num": "17",
+            "title": "Lihat Kebunku (Taman Bunga)",
+            "artist": "Aku Jeje",
+            "spotify_url": "https://open.spotify.com/track/5dvIK269hL3eZXQMG4Vc2C?si=6450dd7bc2f141cc",
+            "track_id": "5dvIK269hL3eZXQMG4Vc2C",
+            "cover": "https://i.scdn.co/image/ab67616d0000b27323a15d3a2c0fc3d9bb6c5911",
+            "fallback": "AJ",
+            "year_info": "Pop Kreatif • Aku Jeje",
+            "origin_story": "Karya dari Aku Jeje yang mengolah kembali inspirasi lagu anak klasik 'Lihat Kebunku' ke dalam aransemen pop modern yang segar dan mudah dikenali.",
+            "lyric_notes": [
+                  {
+                        "part": "Bait Pembuka",
+                        "mood": "Pembuka & Suasana",
+                        "summary": "Inti lirik bait pembuka pada lagu 'Lihat Kebunku (Taman Bunga)' (Aku Jeje)",
+                        "detail": "Menghadirkan nuansa nostalgia taman bunga yang akrab dari masa kecil."
+                  },
+                  {
+                        "part": "Bagian Utama",
+                        "mood": "Inti Emosi & Pesan",
+                        "summary": "Inti lirik bagian utama pada lagu 'Lihat Kebunku (Taman Bunga)' (Aku Jeje)",
+                        "detail": "Menggabungkan melodi familiar dengan sentuhan musik masa kini."
+                  },
+                  {
+                        "part": "Penutup",
+                        "mood": "Penutup & Kesan",
+                        "summary": "Inti lirik penutup pada lagu 'Lihat Kebunku (Taman Bunga)' (Aku Jeje)",
+                        "detail": "Menyisakan kesan unik dan menyenangkan."
+                  }
+            ]
+      },
+      {
+            "num": "18",
+            "title": "Melukis Senja",
+            "artist": "Budi Doremi",
+            "spotify_url": "https://open.spotify.com/track/0ZEYRVISCaqz5yamWZWzaA?si=e83eea8a9c9146d7",
+            "track_id": "0ZEYRVISCaqz5yamWZWzaA",
+            "cover": "https://i.scdn.co/image/ab67616d0000b27337f883f98514a0852046e2f0",
+            "fallback": "BD",
+            "year_info": "2020 • Single Pop • Budi Doremi",
+            "origin_story": "Dirilis oleh Budi Doremi pada 2020, lagu ini ditulis sebagai bentuk dukungan moral bagi siapa saja yang sedang merasa lelah menghadapi masa sulit. Kiasan 'melukis senja' melambangkan harapan dan kehangatan.",
+            "lyric_notes": [
+                  {
+                        "part": "Bait Awal",
+                        "mood": "Pembuka & Suasana",
+                        "summary": "Inti lirik bait awal pada lagu 'Melukis Senja' (Budi Doremi)",
+                        "detail": "Menyapa pendengar yang mungkin sedang menyimpan lelah atau kesedihan."
+                  },
+                  {
+                        "part": "Chorus / Refrein",
+                        "mood": "Inti Emosi & Pesan",
+                        "summary": "Inti lirik chorus / refrein pada lagu 'Melukis Senja' (Budi Doremi)",
+                        "detail": "Memberi penguatan bahwa setiap orang berhak merasa ditemani di saat sulit."
+                  },
+                  {
+                        "part": "Penutup",
+                        "mood": "Penutup & Kesan",
+                        "summary": "Inti lirik penutup pada lagu 'Melukis Senja' (Budi Doremi)",
+                        "detail": "Menghadirkan rasa tenang dan dorongan untuk tetap melangkah maju."
+                  }
+            ]
+      },
+      {
+            "num": "19",
+            "title": "Multo",
+            "artist": "Cup of Joe",
+            "spotify_url": "https://open.spotify.com/track/4cBm8rv2B5BJWU2pDaHVbF?si=924d7ccc87d549f3",
+            "track_id": "4cBm8rv2B5BJWU2pDaHVbF",
+            "cover": "https://i.scdn.co/image/ab67616d0000b273394048503e3be0e65e962638",
+            "fallback": "CJ",
+            "year_info": "2024 • Indie Pop • Cup of Joe",
+            "origin_story": "Lagu dari band asal Filipina, Cup of Joe, yang menggunakan kata 'multo' (dalam bahasa Tagalog berarti hantu/bayangan) sebagai metafora kenangan masa lalu yang terus menghantui pikiran.",
+            "lyric_notes": [
+                  {
+                        "part": "Bait Awal",
+                        "mood": "Pembuka & Suasana",
+                        "summary": "Inti lirik bait awal pada lagu 'Multo' (Cup of Joe)",
+                        "detail": "Membangun suasana sunyi tentang ingatan lama yang belum benar-benar pergi."
+                  },
+                  {
+                        "part": "Chorus / Refrein",
+                        "mood": "Inti Emosi & Pesan",
+                        "summary": "Inti lirik chorus / refrein pada lagu 'Multo' (Cup of Joe)",
+                        "detail": "Menekankan kuatnya rasa rindu dan bayangan masa lalu yang datang berulang."
+                  },
+                  {
+                        "part": "Penutup",
+                        "mood": "Penutup & Kesan",
+                        "summary": "Inti lirik penutup pada lagu 'Multo' (Cup of Joe)",
+                        "detail": "Ditutup dengan nuansa emosional yang membekas."
+                  }
+            ]
+      }
+];
+
+    function openSongModal(num) {
+      const song = SONGS_CATALOG.find((item) => item.num === num);
+      if (!song) return;
+
+      document.getElementById('songModalTitle').textContent = `${song.num} • ${song.title} — Spotify`;
+      document.getElementById('songModalHeading').textContent = song.title;
+      document.getElementById('songModalSub').textContent = song.artist;
+      const yearBadge = document.getElementById('songModalYearBadge');
+      if (yearBadge) yearBadge.textContent = song.year_info;
+
+      const coverEl = document.getElementById('songModalCover');
+      coverEl.src = song.cover;
+      coverEl.alt = `${song.title} - ${song.artist}`;
+
+      const embedEl = document.getElementById('songSpotifyEmbed');
+      const embedUrl = `https://open.spotify.com/embed/track/${song.track_id}?utm_source=generator&theme=0`;
+      embedEl.src = embedUrl;
+
+      const restartBtn = document.getElementById('songModalRestartBtn');
+      if (restartBtn) {
+        restartBtn.onclick = () => {
+          embedEl.src = 'about:blank';
+          setTimeout(() => {
+            embedEl.src = `${embedUrl}&_restart=${Date.now()}`;
+            embedEl.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+            const toast = document.getElementById('toast');
+            if (toast) {
+              toast.textContent = `Memulai "${song.title}" dari awal`;
+              toast.classList.add('show');
+              clearTimeout(window.__restartToastTimer);
+              window.__restartToastTimer = setTimeout(() => toast.classList.remove('show'), 2000);
+            }
+          }, 80);
+        };
+      }
+
+      document.getElementById('songModalOrigin').textContent = song.origin_story;
+
+      const lyricsList = document.getElementById('songModalLyrics');
+      lyricsList.innerHTML = '';
+      song.lyric_notes.forEach((note) => {
+        const li = document.createElement('li');
+        li.className = 'lyric-line-card';
+        const moodText = note.mood ? `<span class="lyric-mood-label">${note.mood}</span>` : '';
+        const summaryText = note.summary ? `<div class="lyric-summary-text">${note.summary}</div>` : '';
+        li.innerHTML = `
+          <div class="lyric-line-top">
+            <span class="lyric-section-badge">${note.part}</span>
+            ${moodText}
+          </div>
+          ${summaryText}
+          <div class="lyric-detail-text">${note.detail}</div>
+        `;
+        lyricsList.appendChild(li);
+      });
+
+      const spotifyBtn = document.getElementById('songModalSpotifyBtn');
+      spotifyBtn.href = song.spotify_url;
+
+      const copyBtn = document.getElementById('songModalCopyBtn');
+      copyBtn.onclick = () => copyText(song.spotify_url, `Link lagu "${song.title}" disalin`);
+
+      document.getElementById('songModal').classList.add('open');
+      focusModalFirstElement('songModal');
+    }
+
+    const FILMS_CATALOG = [
+      {
+            "key": "endgame",
+            "num": "Film 01",
+            "category": "film",
+            "title": "Avengers: Endgame",
+            "year": "Rilis: 2019",
+            "cover": "https://m.media-amazon.com/images/M/MV5BMTc5MDE2ODcwNV5BMl5BanBnXkFtZTgwMzI2NzQ2NzM@._V1_.jpg",
+            "fallback": "AE",
+            "trailer_title": "Avengers: Endgame (2019) — Official Trailer",
+            "trailer_url": "https://www.youtube.com/embed/TcMBFSGVi1c",
+            "synopsis": "Lima tahun setelah kehilangan besar, para pahlawan yang tersisa menempuh perjalanan lintas waktu untuk mengembalikan keadaan dan menutup satu era besar di semesta Marvel.",
+            "story_beats": [
+                  {
+                        "part": "Alur Pembuka • Hidup di Tengah Kehilangan",
+                        "mood": "Sunyi & Reflektif",
+                        "summary": "Dunia beradaptasi dengan duka sementara peluang baru terbuka lewat Quantum Realm.",
+                        "detail": "Adegan kunci saat rencana lintas waktu disusun memperlihatkan tekad untuk tidak menyerah pada keadaan yang tampak final."
+                  },
+                  {
+                        "part": "Alur Tengah • Menelusuri Jejak Masa Lalu",
+                        "mood": "Strategis & Penuh Kenangan",
+                        "summary": "Setiap tim menghadapi momen emosional ketika kembali ke titik penting sejarah mereka.",
+                        "detail": "Adegan kunci pertemuan lintas generasi dan waktu mempertegas perubahan sikap para tokoh utama."
+                  },
+                  {
+                        "part": "Alur Puncak • Pertarungan Penentuan",
+                        "mood": "Megah & Menggetarkan",
+                        "summary": "Seluruh sekutu bersatu menghadapi ancaman terbesar demi keberlangsungan semesta.",
+                        "detail": "Adegan kunci kembalinya para pahlawan serta keputusan akhir menjadi penutup perjalanan generasi awal yang membekas."
+                  }
+            ],
+            "music_desc": "Skor orkestra yang megah dan penuh dinamika mengiringi pergeseran emosi dari keheningan duka menuju kebangkitan bersama, mencerminkan tema warisan, pengorbanan, dan harapan.",
+            "theme_notes": [
+                  {
+                        "part": "Tema Film • Kebangkitan & Persatuan",
+                        "mood": "Orkestral & Penuh Tensi",
+                        "summary": "Mengangkat suasana ketika harapan yang sempat pudar kembali menyala serentak.",
+                        "detail": "Fungsi di semesta: menjadi titik kulminasi yang menyatukan berbagai benang merah cerita sejak fase awal."
+                  },
+                  {
+                        "part": "Pesan di Film • Warisan dan Pengorbanan",
+                        "mood": "Haru & Tegas",
+                        "summary": "Menyoroti arti memberi ruang bagi generasi berikutnya serta keberanian menuntaskan tanggung jawab.",
+                        "detail": "Fungsi di semesta: menutup bab besar kisah tim utama sekaligus membuka jalan bagi arah semesta yang baru."
+                  }
+            ]
+      },
+      {
+            "key": "ds2",
+            "num": "Film 02",
+            "category": "film",
+            "title": "Doctor Strange in the Multiverse of Madness",
+            "year": "Rilis: 2022",
+            "cover": "https://mediaproxy.tvtropes.org/width/1200/https://static.tvtropes.org/pmwiki/pub/images/img_2740_0.jpeg",
+            "fallback": "DS2",
+            "trailer_title": "Doctor Strange in the Multiverse of Madness (2022) — Official Trailer",
+            "trailer_url": "https://www.youtube.com/embed/aWzlQ2N6qqg",
+            "synopsis": "Stephen Strange melintasi beragam semesta alternatif bersama America Chavez ketika batas antar-realitas terancam oleh duka mendalam dan ambisi.",
+            "story_beats": [
+                  {
+                        "part": "Alur Pembuka • Retaknya Batas Realitas",
+                        "mood": "Misterius & Mendesak",
+                        "summary": "Kemunculan ancaman lintas dimensi memaksa Strange melindungi kekuatan multiverse.",
+                        "detail": "Adegan kunci pelarian melintasi berbagai dunia memperkenalkan aturan dan risiko semesta paralel."
+                  },
+                  {
+                        "part": "Alur Tengah • Cerminan Pilihan Hidup",
+                        "mood": "Ganjil & Penuh Kejutan",
+                        "summary": "Setiap realitas memperlihatkan versi berbeda dari tokoh dan keputusan yang pernah diambil.",
+                        "detail": "Adegan kunci di ruang lintas dimensi menantang cara pandang Strange tentang kendali dan tanggung jawab."
+                  },
+                  {
+                        "part": "Alur Puncak • Melepaskan Obsesi Kendali",
+                        "mood": "Tegang & Sarat Makna",
+                        "summary": "Konfrontasi puncak menekankan pentingnya berdamai dengan luka dan memberi kepercayaan.",
+                        "detail": "Adegan kunci penutup memperlihatkan kedewasaan baru dalam memahami kekuatan dan batasan diri."
+                  }
+            ],
+            "music_desc": "Komposisi bertempo tajam dengan warna mistis dan sentuhan klasik-modern menghadirkan nuansa gelap, ganjil, dan penuh kejutan yang selaras dengan tema realitas alternatif dan duka.",
+            "theme_notes": [
+                  {
+                        "part": "Tema Film • Labirin Realitas",
+                        "mood": "Mistis & Tajam",
+                        "summary": "Membangun atmosfer tidak terduga setiap kali latar berpindah antar-semesta.",
+                        "detail": "Fungsi di semesta: memperluas cakrawala cerita ke ranah multiverse dan dinamika mistik."
+                  },
+                  {
+                        "part": "Pesan di Film • Duka dan Kendali Diri",
+                        "mood": "Kelam & Reflektif",
+                        "summary": "Menggambarkan bagaimana rasa kehilangan yang tidak diproses dapat mendorong tindakan ekstrem.",
+                        "detail": "Fungsi di semesta: memperkenalkan konsekuensi lintas semesta yang memengaruhi arah cerita fase berikutnya."
+                  }
+            ]
+      },
+      {
+            "key": "nwh",
+            "num": "Film 03",
+            "category": "film",
+            "title": "Spider-Man: No Way Home",
+            "year": "Rilis: 2021",
+            "cover": "https://cdn0-production-images-kly.akamaized.net/ORO5BMauxeVgQwK2gm4tM-5PmQg=/1200x1600/smart/filters:quality(75):strip_icc():format(webp)/kly-media-production/medias/3626225/original/083910500_1636362148-FDo0mohVQAAP5Td.jpg",
+            "fallback": "NWH",
+            "trailer_title": "Spider-Man: No Way Home (2021) — Official Trailer",
+            "trailer_url": "https://www.youtube.com/embed/JfVOs4VSpmA",
+            "synopsis": "Terbukanya identitas Peter Parker memicu kekacauan lintas semesta yang mempertemukannya dengan tokoh dari dunia lain sekaligus menguji arti kedewasaan.",
+            "story_beats": [
+                  {
+                        "part": "Alur Pembuka • Dunia yang Berubah Seketika",
+                        "mood": "Gelisah & Penuh Tekanan",
+                        "summary": "Identitas rahasia yang terungkap mengubah keseharian Peter dan orang-orang terdekatnya.",
+                        "detail": "Adegan kunci saat mantra dijalankan menjadi pemicu terbukanya celah antar-semesta."
+                  },
+                  {
+                        "part": "Alur Tengah • Kesempatan Kedua Lintas Dunia",
+                        "mood": "Nostalgik & Emosional",
+                        "summary": "Peter memilih membantu menyembuhkan para tamu lintas semesta alih-alih menyerah pada keadaan.",
+                        "detail": "Adegan kunci kebersamaan para Spider-Man menjadi momen penting yang menguatkan empati dan kerja sama."
+                  },
+                  {
+                        "part": "Alur Puncak • Pilihan yang Mendewasakan",
+                        "mood": "Haru & Sunyi",
+                        "summary": "Peter mengambil keputusan besar demi menjaga keseimbangan dunia meski harus merelakan banyak hal.",
+                        "detail": "Adegan kunci akhir menegaskan peralihan Peter dari pahlawan muda yang bergantung menjadi sosok mandiri."
+                  }
+            ],
+            "music_desc": "Perpaduan tema heroik yang ceria dengan melodi sendu dan hangat mengiringi pergeseran cerita dari petualangan ringan menuju pendewasaan yang penuh empati.",
+            "theme_notes": [
+                  {
+                        "part": "Tema Film • Harapan di Tengah Badai",
+                        "mood": "Hangat & Emosional",
+                        "summary": "Menyeimbangkan rasa kehilangan dengan semangat untuk tetap berbuat baik.",
+                        "detail": "Fungsi di semesta: menuntaskan trilogi awal sekaligus menghubungkan berbagai era kisah Spider-Man."
+                  },
+                  {
+                        "part": "Pesan di Film • Tanggung Jawab dan Kerelaan",
+                        "mood": "Dewasa & Tulus",
+                        "summary": "Menekankan bahwa keberanian sejati sering hadir saat memilih kebaikan bersama di atas kepentingan pribadi.",
+                        "detail": "Fungsi di semesta: membentuk fondasi baru yang lebih mandiri bagi perjalanan sang karakter."
+                  }
+            ]
+      },
+      {
+            "key": "dpw",
+            "num": "Film 04",
+            "category": "film",
+            "title": "Deadpool & Wolverine",
+            "year": "Rilis: 2024",
+            "cover": "https://m.media-amazon.com/images/M/MV5BZTk5ODY0MmQtMzA3Ni00NGY1LThiYzItZThiNjFiNDM4MTM3XkEyXkFqcGc@._V1_QL75_UX380_CR0%2C0%2C380%2C562_.jpg",
+            "fallback": "D&W",
+            "trailer_title": "Deadpool & Wolverine (2024) — Trailer 2 Oficial Dublado",
+            "trailer_url": "https://www.youtube.com/embed/dEbe0rS4Z2A",
+            "synopsis": "Wade Wilson terseret dalam misi penyelamatan linimasa bersama Wolverine, memadukan aksi penuh kejutan, sindiran tajam, dan dinamika dua tokoh berkepribadian bertolak belakang.",
+            "story_beats": [
+                  {
+                        "part": "Alur Pembuka • Panggilan Tak Terduga",
+                        "mood": "Lincah & Satir",
+                        "summary": "Kehidupan Wade yang biasa berubah saat ancaman terhadap dunianya muncul.",
+                        "detail": "Adegan kunci awal langsung menetapkan gaya bertutur blak-blakan dan penuh referensi."
+                  },
+                  {
+                        "part": "Alur Tengah • Benturan Dua Kutub",
+                        "mood": "Kasar & Komikal",
+                        "summary": "Celoteh tanpa rem Deadpool beradu dengan sikap dingin dan penuh beban dari Wolverine.",
+                        "detail": "Adegan kunci pertarungan dan perdebatan keduanya mengubah gesekan menjadi kerja sama yang efektif."
+                  },
+                  {
+                        "part": "Alur Puncak • Bertahan Demi yang Berarti",
+                        "mood": "Penuh Semangat & Setia Kawan",
+                        "summary": "Keduanya menghadapi ancaman besar bersama dengan tekad yang saling menguatkan.",
+                        "detail": "Adegan kunci puncak menunjukkan sisi tulus di balik humor dan aksi yang meledak-ledak."
+                  }
+            ],
+            "music_desc": "Irama rock dan lagu berenergi tinggi berpadu dengan hentakan aksi yang cepat, menghadirkan nuansa segar, nakal, dan penuh semangat perlawanan.",
+            "theme_notes": [
+                  {
+                        "part": "Tema Film • Aksi Tanpa Batas",
+                        "mood": "Enerjik & Berani",
+                        "summary": "Memacu adrenalin sekaligus menjaga suasana tetap ringan dan menghibur.",
+                        "detail": "Fungsi di semesta: merayakan perjalanan lintas era karakter serta menyatukan tokoh baru ke semesta utama."
+                  },
+                  {
+                        "part": "Pesan di Film • Kesempatan Kedua & Persahabatan",
+                        "mood": "Jujur & Tangguh",
+                        "summary": "Menunjukkan bahwa sosok yang merasa gagal di masa lalu tetap bisa menemukan arti perjuangan baru.",
+                        "detail": "Fungsi di semesta: memberi jembatan emosional dan komedi yang menyegarkan alur multiverse."
+                  }
+            ]
+      },
+      {
+            "key": "xmendfp",
+            "num": "Film 05",
+            "category": "film",
+            "title": "X-Men: Days of Future Past",
+            "year": "Rilis: 2014",
+            "cover": "https://media.themoviedb.org/t/p/w500/tYfijzolzgoMOtegh1Y7j2Enorg.jpg",
+            "fallback": "DOFP",
+            "trailer_title": "X-Men: Days of Future Past (2014) — Official Trailer",
+            "trailer_url": "https://www.youtube.com/embed/6acRHWnfZAE",
+            "synopsis": "Di tengah masa depan yang terancam kehancuran, kesadaran Wolverine dikirim ke masa lalu untuk menyatukan sekutu lama dan mengubah arah sejarah.",
+            "story_beats": [
+                  {
+                        "part": "Alur Pembuka • Bayang-Bayang Kepunahan",
+                        "mood": "Kelam & Mendesak",
+                        "summary": "Masa depan yang suram mendorong upaya terakhir mengirim kesadaran ke masa lalu.",
+                        "detail": "Adegan kunci pembuka langsung memperlihatkan taruhan besar yang dihadapi para tokoh."
+                  },
+                  {
+                        "part": "Alur Tengah • Merajut Kepercayaan Lama",
+                        "mood": "Strategis & Penuh Konflik Batin",
+                        "summary": "Upaya menyatukan pandangan yang berbeda di masa lalu menjadi kunci perubahan.",
+                        "detail": "Adegan kunci pertemuan tokoh-tokoh utamanya menyoroti perdebatan antara harapan dan kewaspadaan."
+                  },
+                  {
+                        "part": "Alur Puncak • Mengubah Arah Sejarah",
+                        "mood": "Penuh Harapan & Lega",
+                        "summary": "Keputusan di masa lalu mengubah masa depan menjadi lebih terbuka dan menjanjikan.",
+                        "detail": "Adegan kunci penutup memperlihatkan dampak jangka panjang dari satu pilihan tepat."
+                  }
+            ],
+            "music_desc": "Skor dramatis berbalut orkestra megah membangun ketegangan lintas waktu dan nuansa harapan, mencerminkan perjuangan menulis ulang masa depan.",
+            "theme_notes": [
+                  {
+                        "part": "Tema Film • Gema Lintas Masa",
+                        "mood": "Megah & Tegang",
+                        "summary": "Menghubungkan emosi masa lalu dan masa depan dalam satu tarikan napas cerita.",
+                        "detail": "Fungsi di semesta: menata ulang garis waktu dan menyatukan dinamika generasi karakter."
+                  },
+                  {
+                        "part": "Pesan di Film • Harapan Melawan Rasa Takut",
+                        "mood": "Reflektif & Optimis",
+                        "summary": "Mengajak melihat bahwa masa depan tidak sepenuhnya terkunci oleh luka masa lalu.",
+                        "detail": "Fungsi di semesta: menjadi poros cerita lintas waktu yang menyegarkan kelangsungan semesta."
+                  }
+            ]
+      },
+      {
+            "key": "hawkeye",
+            "num": "Show 01",
+            "category": "show",
+            "title": "Hawkeye",
+            "year": "Rilis: 2021",
+            "cover": "https://cdn.marvel.com/content/2x/hawkeye_lob_crd_04.jpg",
+            "fallback": "HK",
+            "trailer_title": "Hawkeye (2021) — Official Trailer",
+            "trailer_url": "https://www.youtube.com/embed/5VYb3B1ETlk",
+            "synopsis": "Di tengah suasana liburan musim dingin di kota besar, Clint Barton dan pemanah muda Kate Bishop terseret ke konflik jalanan yang menguji keberanian dan tanggung jawab.",
+            "story_beats": [
+                  {
+                        "part": "Alur Awal • Liburan yang Berubah Arah",
+                        "mood": "Ringan & Penuh Kejutan",
+                        "summary": "Rencana pulang yang tenang berubah menjadi misi tak terduga akibat jejak masa lalu.",
+                        "detail": "Adegan kunci awal mempertemukan Clint dengan semangat dan rasa ingin tahu Kate Bishop."
+                  },
+                  {
+                        "part": "Alur Tengah • Belajar dari Pengalaman",
+                        "mood": "Akrab & Dinamis",
+                        "summary": "Keduanya menghadapi berbagai situasi penuh aksi sambil saling memahami sudut pandang.",
+                        "detail": "Adegan kunci kerja sama di tengah kota memperlihatkan perpaduan ketenangan dan spontanitas."
+                  },
+                  {
+                        "part": "Alur Akhir • Menutup dengan Hangat",
+                        "mood": "Hangat & Penuh Apresiasi",
+                        "summary": "Konflik terselesaikan dan membuka babak baru bagi generasi penerus.",
+                        "detail": "Adegan kunci penutup menegaskan nilai keluarga, persahabatan, dan keberanian memulai."
+                  }
+            ],
+            "music_desc": "Sentuhan melodi liburan musim dingin yang hangat berpadu dengan ritme aksi kota yang lincah, memberi nuansa akrab, ringan, dan membumi.",
+            "theme_notes": [
+                  {
+                        "part": "Tema Film • Hangat di Tengah Kota",
+                        "mood": "Ceria & Lincah",
+                        "summary": "Menghadirkan suasana akrab yang dekat dengan kehidupan sehari-hari.",
+                        "detail": "Fungsi di semesta: menghadirkan cerita berskala jalanan sekaligus memperkenalkan penerus pahlawan."
+                  },
+                  {
+                        "part": "Pesan di Film • Keberanian Melangkah",
+                        "mood": "Inspiratif & Akrab",
+                        "summary": "Menyoroti semangat belajar, mengakui kesalahan, dan tetap berdiri membela kebaikan.",
+                        "detail": "Fungsi di semesta: memperkaya keragaman nada cerita dengan fokus pada hubungan mentor dan penerus."
+                  }
+            ]
+      },
+      {
+            "key": "loki",
+            "num": "Show 02",
+            "category": "show",
+            "title": "Loki",
+            "year": "Rilis: 2021",
+            "cover": "https://m.media-amazon.com/images/M/MV5BYzA2YjM2ZWQtYTZhMS00OTI3LTlhYzQtZjBiZWZkMDdlNjA5XkEyXkFqcGc@._V1_QL75_UX380_CR0%2C0%2C380%2C562_.jpg",
+            "fallback": "LK",
+            "trailer_title": "Loki (2021) — Official Trailer",
+            "trailer_url": "https://www.youtube.com/embed/dug56u8NN7g",
+            "synopsis": "Setelah terlepas dari garis waktu utama, Loki dibawa ke lembaga pengawas waktu dan menghadapi pertanyaan mendalam tentang identitas, pilihan, serta takdir.",
+            "story_beats": [
+                  {
+                        "part": "Alur Awal • Terlempar ke Luar Waktu",
+                        "mood": "Retro-Sci-Fi & Penuh Tanya",
+                        "summary": "Loki berhadapan dengan aturan ketat dan realitas baru di luar kendalinya.",
+                        "detail": "Adegan kunci awal mengubah perspektif Loki tentang kekuasaan dan arah hidupnya."
+                  },
+                  {
+                        "part": "Alur Tengah • Menatap Bayangan Diri",
+                        "mood": "Misterius & Introspektif",
+                        "summary": "Perjalanan melintasi berbagai lini masa memaksa Loki memahami makna ikatan dan kepercayaan.",
+                        "detail": "Adegan kunci pertemuan antar-versi memperlihatkan sisi rapuh sekaligus tumbuh dari sang tokoh."
+                  },
+                  {
+                        "part": "Alur Akhir • Memilih Jalan Sendiri",
+                        "mood": "Filosofis & Menggugah",
+                        "summary": "Keputusan besar diambil demi memberi arti pada kebebasan dan keberlangsungan waktu.",
+                        "detail": "Adegan kunci penutup menandai perubahan karakter yang matang dan berkesan."
+                  }
+            ],
+            "music_desc": "Perpaduan bunyi synth retro-futuristik dan instrumen klasik yang emosional membangun nuansa misterius, elegan, dan penuh perenungan.",
+            "theme_notes": [
+                  {
+                        "part": "Tema Film • Denyut Waktu",
+                        "mood": "Hipnotis & Emosional",
+                        "summary": "Menggambarkan aliran waktu yang tak henti serta pencarian arah diri.",
+                        "detail": "Fungsi di semesta: membuka fondasi konsep multiverse dan dinamika garis waktu secara luas."
+                  },
+                  {
+                        "part": "Pesan di Film • Identitas dan Kehendak Bebas",
+                        "mood": "Mendalam & Reflektif",
+                        "summary": "Mengangkat pertanyaan tentang seberapa besar peran pilihan pribadi dalam membentuk jati diri.",
+                        "detail": "Fungsi di semesta: mengubah tokoh antagonis menjadi figur sentral yang sarat perkembangan batin."
+                  }
+            ]
+      },
+      {
+            "key": "moonknight",
+            "num": "Show 03",
+            "category": "show",
+            "title": "Moon Knight",
+            "year": "Rilis: 2022",
+            "cover": "https://i.redd.it/ywwaj2lkzore1.jpeg",
+            "fallback": "MK",
+            "trailer_title": "Moon Knight (2022) — Official Trailer",
+            "trailer_url": "https://www.youtube.com/embed/x7Krla_UxRg",
+            "synopsis": "Steven Grant perlahan menyingkap misteri identitas lain di dalam dirinya yang berkaitan dengan mitologi kuno, dalam kisah penuh teka-teki dan pergulatan batin.",
+            "story_beats": [
+                  {
+                        "part": "Alur Awal • Batas yang Kabur",
+                        "mood": "Misterius & Penuh Teka-Teki",
+                        "summary": "Kejadian ganjil dan hilangnya kendali waktu memaksa Steven mencari kebenaran.",
+                        "detail": "Adegan kunci awal membangun rasa penasaran atas realitas yang dijalani tokoh utama."
+                  },
+                  {
+                        "part": "Alur Tengah • Menjelajah Misteri Kuno",
+                        "mood": "Tegang & Sarat Simbol",
+                        "summary": "Pencarian petunjuk membawa cerita ke nuansa mitologi sekaligus konflik batin yang dalam.",
+                        "detail": "Adegan kunci dialog antar-identitas memperlihatkan pergulatan antara sisi lembut dan sisi tegas."
+                  },
+                  {
+                        "part": "Alur Akhir • Berdamai dengan Diri",
+                        "mood": "Emosional & Kuat",
+                        "summary": "Penerimaan diri menjadi kunci untuk menghadapi puncak ancaman.",
+                        "detail": "Adegan kunci penutup menegaskan bahwa mengakui luka adalah langkah awal untuk pulih."
+                  }
+            ],
+            "music_desc": "Warna musik bernuansa Timur Tengah dan mitologi kuno yang dipadukan dengan aransemen modern menciptakan suasana mistis, intens, dan penuh karakter.",
+            "theme_notes": [
+                  {
+                        "part": "Tema Film • Bayangan & Mitologi",
+                        "mood": "Misterius & Intens",
+                        "summary": "Menghadirkan atmosfer magis dan psikologis yang berbeda dari serial lainnya.",
+                        "detail": "Fungsi di semesta: memperkenalkan sudut pandang baru yang lebih psikologis dan bernuansa mitologi."
+                  },
+                  {
+                        "part": "Pesan di Film • Penerimaan & Keutuhan Diri",
+                        "mood": "Empatik & Menguatkan",
+                        "summary": "Menyoroti pentingnya memahami dan menerima setiap bagian dari perjalanan diri sendiri.",
+                        "detail": "Fungsi di semesta: memperkaya variasi cerita dengan eksplorasi karakter yang intim dan emosional."
+                  }
+            ]
+      }
+];
+
+    let currentFilmActiveTab = 'trailer';
+
+    function switchFilmModalTab(tabName) {
+      currentFilmActiveTab = tabName;
+      document.querySelectorAll('#filmTabBar .film-tab-btn').forEach((btn) => {
+        btn.classList.toggle('active', btn.getAttribute('data-film-tab') === tabName);
+      });
+      document.getElementById('filmPanelTrailer')?.classList.toggle('active', tabName === 'trailer');
+      document.getElementById('filmPanelStory')?.classList.toggle('active', tabName === 'story');
+      document.getElementById('filmPanelMusic')?.classList.toggle('active', tabName === 'music');
+    }
+
+    function openFilmDetail(filmKey) {
+      const item = FILMS_CATALOG.find((f) => f.key === filmKey);
+      if (!item) return;
+
+      document.getElementById('videoTitle').textContent = `${item.num} • ${item.title}`;
+      const overviewBox = document.getElementById('filmOverviewBox');
+      const tabBar = document.getElementById('filmTabBar');
+      if (overviewBox) overviewBox.style.display = 'grid';
+      if (tabBar) tabBar.style.display = 'flex';
+
+      const posterEl = document.getElementById('filmModalPoster');
+      if (posterEl) {
+        posterEl.src = item.cover;
+        posterEl.alt = item.title;
+      }
+      const typeEl = document.getElementById('filmModalType');
+      if (typeEl) typeEl.textContent = item.category === 'show' ? 'Serial / Show Favorit' : 'Film Favorit';
+      const headingEl = document.getElementById('filmModalHeading');
+      if (headingEl) headingEl.textContent = item.title;
+      const metaEl = document.getElementById('filmModalMeta');
+      if (metaEl) metaEl.textContent = `${item.num} • ${item.year}`;
+      const synEl = document.getElementById('filmModalSynopsis');
+      if (synEl) synEl.textContent = item.synopsis;
+
+      const storyList = document.getElementById('filmModalStoryList');
+      if (storyList) {
+        storyList.innerHTML = '';
+        (item.story_beats || []).forEach((beat) => {
+          const li = document.createElement('li');
+          li.className = 'lyric-line-card';
+          li.style.borderLeftColor = 'var(--accent)';
+          li.innerHTML = `
+            <div class="lyric-line-top">
+              <span class="lyric-section-badge" style="color:var(--accent);background:var(--accent-soft);">${beat.part}</span>
+              <span class="lyric-mood-label">${beat.mood}</span>
+            </div>
+            <div class="lyric-summary-text">${beat.summary}</div>
+            <div class="lyric-detail-text">${beat.detail}</div>
+          `;
+          storyList.appendChild(li);
+        });
+      }
+
+      const musicDescEl = document.getElementById('filmModalMusicDesc');
+      if (musicDescEl) musicDescEl.textContent = item.music_desc || '';
+
+      const themesList = document.getElementById('filmModalThemesList');
+      if (themesList) {
+        themesList.innerHTML = '';
+        (item.theme_notes || []).forEach((tn) => {
+          const li = document.createElement('li');
+          li.className = 'lyric-line-card';
+          li.innerHTML = `
+            <div class="lyric-line-top">
+              <span class="lyric-section-badge">${tn.part}</span>
+              <span class="lyric-mood-label">${tn.mood}</span>
+            </div>
+            <div class="lyric-summary-text">${tn.summary}</div>
+            <div class="lyric-detail-text">${tn.detail}</div>
+          `;
+          themesList.appendChild(li);
+        });
+      }
+
+      const frame = document.getElementById('videoFrame');
+      const localVideo = document.getElementById('localVideoPlayer');
+      localVideo.pause();
+      localVideo.removeAttribute('src');
+      localVideo.style.display = 'none';
+      frame.style.display = 'block';
+      const cleanUrl = item.trailer_url.replace('www.youtube.com/embed/', 'www.youtube-nocookie.com/embed/');
+      const sep = cleanUrl.includes('?') ? '&' : '?';
+      frame.src = `${cleanUrl}${sep}rel=0&modestbranding=1&playsinline=1`;
+
+      const ytBtn = document.getElementById('videoExternalLink');
+      if (ytBtn) {
+        const vidMatch = cleanUrl.match(/embed\/([a-zA-Z0-9_-]+)/);
+        if (vidMatch) {
+          ytBtn.href = `https://www.youtube.com/watch?v=${vidMatch[1]}`;
+          ytBtn.style.display = 'inline-flex';
+        } else {
+          ytBtn.style.display = 'none';
+        }
+      }
+
+      switchFilmModalTab('trailer');
+      document.getElementById('videoModal').classList.add('open');
+      focusModalFirstElement('videoModal');
+    }
+
+
+
+    const CHARACTERS_CATALOG = [
+      {
+            "num": "01",
+        "name": "Kate Bishop",
+        "alias": "Pemanah Muda & Penerus Hawkeye • Diperankan oleh Hailee Steinfeld",
+        "role_tag": "Fokus Cerita & Dinamika Penerus",
+        "cover": "https://upload.wikimedia.org/wikipedia/en/6/64/Hailee_Steinfeld_as_Kate_Bishop.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+        "gallery": [
+          "https://upload.wikimedia.org/wikipedia/en/6/64/Hailee_Steinfeld_as_Kate_Bishop.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+          "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/d/d9/Kate_Bishop_Infobox.jpg/revision/latest?cb=20240222150059",
+          "https://hips.hearstapps.com/hmg-prod/images/hawkeye-season-1-kate-1637680783.jpg?crop=0.668xw:1.00xh;0.0785xw,0&resize=1200:*"
+        ],
+        "highlights": [
+          "Keahlian: Panahan presisi, bela diri, dan ketangkasan",
+          "Karakter: Optimis, cepat bertindak, dan penuh empati",
+          "Peran: Jembatan semangat baru di kisah jalanan"
+        ],
+        "origin": "Kate Bishop tumbuh dengan kekaguman mendalam terhadap keberanian para pahlawan yang melindungi kota tanpa kekuatan super. Ketekunannya berlatih panahan dan bela diri sejak dini membentuknya menjadi sosok yang tangkas, percaya diri, dan sigap mengambil tindakan saat orang di sekitarnya berada dalam bahaya.",
+        "arc": [
+          {
+            "part": "Awal Pembentukan Karakter",
+            "desc": "Terinspirasi oleh aksi penyelamatan di New York, Kate mengasah keterampilan panahan dan disiplin diri hingga siap menghadapi situasi berisiko."
+          },
+          {
+            "part": "Pertemuan & Dinamika Kerja Sama",
+            "desc": "Keterlibatannya dalam konflik tak terduga mempertemukannya langsung dengan Clint Barton, menghadirkan perpaduan antara semangat muda dan pengalaman lapangan."
+          },
+          {
+            "part": "Kematangan & Tanggung Jawab",
+            "desc": "Melalui berbagai tantangan, Kate belajar bahwa keberanian sejati tidak hanya diukur dari ketepatan bidikan, melainkan juga ketulusan menjaga orang lain."
+          }
+        ]
+      },
+      {
+            "num": "02",
+            "name": "Tony Stark",
+            "alias": "Inovator Teknologi & Iron Man • Diperankan oleh Robert Downey Jr.",
+            "role_tag": "Pilar Strategi & Transformasi Karakter",
+            "cover": "https://i.guim.co.uk/img/media/f76e2c99e1d0683752be0bc8708f37a09cb4c124/0_205_3072_1843/master/3072.jpg?width=1200&quality=85&auto=format&fit=max&s=76cf40bec019f46ed89492c8fdad0193",
+            "gallery": [
+                  "https://i.guim.co.uk/img/media/f76e2c99e1d0683752be0bc8708f37a09cb4c124/0_205_3072_1843/master/3072.jpg?width=1200&quality=85&auto=format&fit=max&s=76cf40bec019f46ed89492c8fdad0193",
+                  "https://i.pinimg.com/736x/31/76/f3/3176f3cb386210985c8839734d072d9d.jpg",
+                  "https://awsimages.detik.net.id/community/media/visual/2023/06/12/iron-man-3-2_169.png?w=1200"
+            ],
+            "highlights": [
+                  "Keahlian: Rekayasa teknologi, kecerdasan strategis, dan zirah Iron Man",
+                  "Karakter: Cerdas, tajam berucap, dan terus berkembang",
+                  "Peran: Penggerak inovasi dan pengambil keputusan besar"
+            ],
+            "origin": "Tony Stark dikenal sebagai perekayasa brilian yang memimpin pengembangan teknologi modern. Pengalaman hidup yang mengubah cara pandangnya mendorong Tony menciptakan zirah berteknologi tinggi dan mengarahkan kemampuannya untuk melindungi keselamatan banyak orang.",
+            "arc": [
+                  {
+                        "part": "Titik Balik Kesadaran",
+                        "desc": "Perubahan pandangan hidup membuat Tony mengalihkan fokus dari sekadar inovasi industri menuju perlindungan dan pencegahan ancaman."
+                  },
+                  {
+                        "part": "Kepemimpinan & Kolaborasi",
+                        "desc": "Sebagai salah satu tokoh sentral tim, ia berperan penting dalam merancang perlengkapan, menyusun strategi, dan menghadapi krisis lintas skala."
+                  },
+                  {
+                        "part": "Puncak Pengorbanan & Warisan",
+                        "desc": "Perjalanan panjangnya mencapai puncak saat ia memilih langkah paling menentukan demi menyelamatkan masa depan bersama."
+                  }
+            ]
+      },
+      {
+            "num": "03",
+            "name": "Daredevil",
+            "alias": "Matt Murdock • Diperankan oleh Charlie Cox",
+            "role_tag": "Penegak Keadilan & Keteguhan Prinsip",
+            "cover": "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/d/d7/Daredevil_Infobox.jpg/revision/latest?cb=20260319203044",
+            "gallery": [
+                  "https://static.wikia.nocookie.net/marvelcinematicuniverse/images/d/d7/Daredevil_Infobox.jpg/revision/latest?cb=20260319203044",
+                  "https://upload.wikimedia.org/wikipedia/en/1/1b/Charlie_Cox_Daredevil.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+                  "https://variety.com/wp-content/uploads/2018/10/daredevil-season-3-e1539888008263.jpg?w=1000&h=667&crop=1"
+            ],
+            "highlights": [
+                  "Keahlian: Indra tajam, bela diri jarak dekat, dan keahlian hukum",
+                  "Karakter: Teguh berprinsip, gigih, dan penuh ketahanan",
+                  "Peran: Penjaga keadilan di ruang sidang maupun jalanan"
+            ],
+            "origin": "Matt Murdock kehilangan penglihatannya sejak masa kecil, namun indra pendengaran, penciuman, sentuhan, dan keseimbangannya berkembang jauh melampaui batas biasa. Ia menjalani dua peran yang saling melengkapi: membela keadilan lewat jalur hukum pada siang hari dan melindungi warga lingkungannya pada malam hari.",
+            "arc": [
+                  {
+                        "part": "Hukum & Jalanan",
+                        "desc": "Matt memperjuangkan keadilan melalui jalur hukum formal sambil tetap turun tangan ketika sistem belum mampu menjangkau ancaman nyata."
+                  },
+                  {
+                        "part": "Ketangguhan Menghadapi Tekanan",
+                        "desc": "Ia dikenal karena daya tahan mental dan fisik yang kuat ketika menghadapi lawan maupun dilema moral yang berat."
+                  },
+                  {
+                        "part": "Kehadiran di Semesta yang Lebih Luas",
+                        "desc": "Perannya memperkaya cerita dengan nuansa keadilan sosial, disiplin, dan keberanian membela masyarakat sekitar."
+                  }
+            ]
+      }
+];
+
+    function openCharacterModal(num) {
+      const ch = CHARACTERS_CATALOG.find((item) => item.num === num);
+      if (!ch) return;
+
+      document.getElementById('charModalTitle').textContent = `Profil Karakter ${ch.num} • ${ch.name}`;
+      document.getElementById('charModalHeading').textContent = ch.name;
+      document.getElementById('charModalSub').textContent = ch.alias;
+
+      const stageBox = document.querySelector('#charModal .spotify-stage');
+      if (stageBox) {
+        stageBox.style.background = 'linear-gradient(155deg, rgba(96, 165, 250, 0.16), var(--surface-soft))';
+        stageBox.style.borderRadius = '18px';
+        stageBox.style.padding = '18px';
+      }
+
+      const coverEl = document.getElementById('charModalCover');
+      coverEl.src = ch.cover;
+      coverEl.alt = ch.name;
+      coverEl.style.width = '92px';
+      coverEl.style.height = '92px';
+      coverEl.style.borderRadius = '16px';
+      coverEl.style.objectFit = 'cover';
+      coverEl.style.objectPosition = 'top center';
+
+      let highlightWrap = document.getElementById('charHighlightTags');
+      if (!highlightWrap) {
+        highlightWrap = document.createElement('div');
+        highlightWrap.id = 'charHighlightTags';
+        highlightWrap.style.cssText = 'display:flex;flex-wrap:wrap;gap:7px;margin-top:12px;';
+        const galleryWrap = document.getElementById('charGalleryGrid')?.parentElement;
+        if (galleryWrap) {
+          galleryWrap.insertBefore(highlightWrap, document.getElementById('charGalleryGrid'));
+        }
+      }
+      highlightWrap.innerHTML = '';
+      (ch.highlights || []).forEach((tagText) => {
+        const chip = document.createElement('span');
+        chip.className = 'spotify-tag';
+        chip.textContent = tagText;
+        highlightWrap.appendChild(chip);
+      });
+
+      const galleryGrid = document.getElementById('charGalleryGrid');
+      if (galleryGrid && Array.isArray(ch.gallery)) {
+        galleryGrid.style.marginTop = '12px';
+        galleryGrid.style.marginBottom = '4px';
+        galleryGrid.innerHTML = '';
+        ch.gallery.forEach((imgSrc, idx) => {
+          const thumbBtn = document.createElement('button');
+          thumbBtn.type = 'button';
+          thumbBtn.style.cssText = 'padding:0;border:2px solid var(--border);border-radius:12px;overflow:hidden;aspect-ratio:4/3;background:#0b1120;cursor:pointer;transition:transform 0.18s ease, border-color 0.18s ease;';
+          if (idx === 0) thumbBtn.style.borderColor = 'var(--accent)';
+          const img = document.createElement('img');
+          img.src = imgSrc;
+          img.alt = `${ch.name} — tampilan ${idx + 1}`;
+          img.style.cssText = 'width:100%;height:100%;object-fit:cover;object-position:top center;display:block;';
+          img.onerror = function() { this.style.opacity = '0.25'; };
+          thumbBtn.appendChild(img);
+          thumbBtn.onclick = () => {
+            coverEl.src = imgSrc;
+            galleryGrid.querySelectorAll('button').forEach((b) => {
+              b.style.borderColor = 'var(--border)';
+              b.style.transform = 'scale(1)';
+            });
+            thumbBtn.style.borderColor = 'var(--accent)';
+            thumbBtn.style.transform = 'scale(1.02)';
+          };
+          galleryGrid.appendChild(thumbBtn);
+        });
+      }
+
+      document.getElementById('charModalOrigin').textContent = ch.origin;
+
+      const arcList = document.getElementById('charModalArc');
+      arcList.innerHTML = '';
+      ch.arc.forEach((step, stepIdx) => {
+        const li = document.createElement('li');
+        li.className = 'lyric-breakdown-item';
+        li.style.borderLeft = '3px solid var(--accent)';
+        li.innerHTML = `<div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:4px;"><span class="lyric-part-tag">${step.part}</span><span class="lyric-mood-label">Tahap 0${stepIdx + 1}</span></div><div class="lyric-part-desc">${step.desc}</div>`;
+        arcList.appendChild(li);
+      });
+
+      document.getElementById('charModal').classList.add('open');
+      focusModalFirstElement('charModal');
+    }
+
+    function closeCharacterModal() {
+      document.getElementById('charModal').classList.remove('open');
+      restoreFocusAfterModal();
+    }
+
+    function closeSongModal() {
+      document.getElementById('songModal').classList.remove('open');
+      document.getElementById('songSpotifyEmbed').src = '';
+      restoreFocusAfterModal();
+    }
+
+    // Modal trailer film (langsung putar video di dalam modal tanpa mengarahkan ke YouTube)
+    function openTrailer(title, videoSourceUrl) {
+      const overviewBox = document.getElementById('filmOverviewBox');
+      const tabBar = document.getElementById('filmTabBar');
+      if (overviewBox) overviewBox.style.display = 'none';
+      if (tabBar) tabBar.style.display = 'none';
+      switchFilmModalTab('trailer');
+      document.getElementById('videoTitle').textContent = title;
+      const frame = document.getElementById('videoFrame');
+      const localVideo = document.getElementById('localVideoPlayer');
+
+      const isDirectVideo = /\.(mp4|webm|ogg)(\?.*)?$/i.test(videoSourceUrl) || videoSourceUrl.startsWith('blob:') || videoSourceUrl.startsWith('data:video');
+
+      if (isDirectVideo) {
+        frame.style.display = 'none';
+        frame.src = '';
+        localVideo.style.display = 'block';
+        localVideo.src = videoSourceUrl;
+        localVideo.load();
+        const playPromise = localVideo.play();
+        if (playPromise && typeof playPromise.catch === 'function') {
+          playPromise.catch(() => {});
+        }
+      } else {
+        localVideo.pause();
+        localVideo.removeAttribute('src');
+        localVideo.style.display = 'none';
+        frame.style.display = 'block';
+        const cleanUrl = videoSourceUrl.replace('www.youtube.com/embed/', 'www.youtube-nocookie.com/embed/');
+        const sep = cleanUrl.includes('?') ? '&' : '?';
+        frame.src = `${cleanUrl}${sep}rel=0&modestbranding=1&playsinline=1`;
+        const ytBtn = document.getElementById('videoExternalLink');
+        if (ytBtn) {
+          const vidMatch = cleanUrl.match(/embed\/([a-zA-Z0-9_-]+)/);
+          if (vidMatch) {
+            ytBtn.href = `https://www.youtube.com/watch?v=${vidMatch[1]}`;
+            ytBtn.style.display = 'inline-flex';
+          } else {
+            ytBtn.style.display = 'none';
+          }
+        }
+      }
+
+      document.getElementById('videoModal').classList.add('open');
+    }
+
+    function closeTrailer() {
+      document.getElementById('videoModal').classList.remove('open');
+      const frame = document.getElementById('videoFrame');
+      const localVideo = document.getElementById('localVideoPlayer');
+      frame.src = '';
+      localVideo.pause();
+      localVideo.removeAttribute('src');
+      localVideo.load();
+      restoreFocusAfterModal();
+    }
+
+
+    let lastFocusedBeforeModal = null;
+
+    function focusModalFirstElement(modalId) {
+      lastFocusedBeforeModal = document.activeElement;
+      const modal = document.getElementById(modalId);
+      if (!modal) return;
+      requestAnimationFrame(() => {
+        const target = modal.querySelector('button.close-modal, button, [href], input, [tabindex]:not([tabindex="-1"])');
+        if (target && typeof target.focus === 'function') {
+          target.focus();
+        }
+      });
+    }
+
+    function restoreFocusAfterModal() {
+      if (lastFocusedBeforeModal && typeof lastFocusedBeforeModal.focus === 'function') {
+        const el = lastFocusedBeforeModal;
+        lastFocusedBeforeModal = null;
+        requestAnimationFrame(() => el.focus());
+      }
+    }
+
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        closeTrailer();
+        closeSongModal();
+        closeCharacterModal();
+        return;
+      }
+      if (e.key === 'Tab') {
+        const activeModal = document.querySelector('.video-modal.open, .song-modal.open, #charModal.open');
+        if (!activeModal) return;
+        const focusables = Array.from(activeModal.querySelectorAll('button:not([disabled]), [href], input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])'))
+          .filter((el) => el.offsetParent !== null);
+        if (focusables.length === 0) return;
+        const first = focusables[0];
+        const last = focusables[focusables.length - 1];
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault();
+          last.focus();
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault();
+          first.focus();
+        }
+      }
+    });
+
+    // Penghitung karakter & kirim kartu ucapan ke Formspree
+    const messageText = document.getElementById('messageText');
+    const charCounter = document.getElementById('charCounter');
+    const greetingForm = document.getElementById('greetingForm');
+    const formStatus = document.getElementById('formStatus');
+    const submitBtn = document.getElementById('submitBtn');
+    messageText.addEventListener('input', () => charCounter.textContent = `${messageText.value.length} / 600 karakter`);
+
+    greetingForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      const nameVal = document.getElementById('senderName').value.trim();
+      const msgVal = messageText.value.trim();
+      if (!nameVal || !msgVal) {
+        formStatus.className = 'form-status error';
+        formStatus.textContent = 'Nama pengirim dan isi pesan wajib diisi.';
+        return;
+      }
+      submitBtn.disabled = true;
+      submitBtn.textContent = 'Mengirim...';
+      formStatus.className = 'form-status';
+      formStatus.textContent = '';
+      try {
+        const res = await fetch(greetingForm.getAttribute('action'), { method: 'POST', headers: { 'Accept': 'application/json' }, body: new FormData(greetingForm) });
+        if (res.ok) {
+          greetingForm.reset();
+          charCounter.textContent = '0 / 600 karakter';
+          formStatus.className = 'form-status success';
+          formStatus.textContent = 'Kartu ucapan terkirim ke email! Hanya pemilik email yang dapat membacanya.';
+        } else {
+          formStatus.className = 'form-status error';
+          formStatus.textContent = 'Pengiriman belum berhasil. Coba lagi atau kirim lewat email langsung.';
+        }
+      } catch {
+        formStatus.className = 'form-status error';
+        formStatus.textContent = 'Terjadi gangguan jaringan saat mengirim pesan.';
+      } finally {
+        submitBtn.disabled = false;
+        submitBtn.textContent = 'Kirim ke Email';
+      }
+    });
+
+    document.getElementById('topBtn').addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    let toastTimer;
+    function copyText(text, message) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).catch(() => fallbackCopy(text));
+      } else {
+        fallbackCopy(text);
+      }
+      const toast = document.getElementById('toast');
+      toast.textContent = message || 'Tersalin';
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 2200);
+    }
+
+    function fallbackCopy(text) {
+      const temp = document.createElement('textarea');
+      temp.value = text;
+      document.body.appendChild(temp);
+      temp.select();
+      document.execCommand('copy');
+      document.body.removeChild(temp);
+    }
+  </script>
+</body>
+</html>
