@@ -2605,7 +2605,7 @@
             <article class="media-card">
               <div class="media-cover mcu-cover">
                 <span class="media-badge">Karakter 01</span>
-                <img src="https://hips.hearstapps.com/hmg-prod/images/hawkeye-season-1-kate-1637680783.jpg?crop=0.668xw:1.00xh;0.0785xw&resize=1200:*" alt="Kate Bishop" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <img src="https://hips.hearstapps.com/hmg-prod/images/hawkeye-season-1-kate-1637680783.jpg?crop=0.668xw:1.00xh;0.0785xw&resize=1200:*" alt="Kate Bishop" data-character-num="01" data-fallback-index="0" onerror="handleCharacterCardImageError(this)" />
                 <span class="media-cover-fallback" style="display:none;">KB</span>
               </div>
               <div class="media-info">
@@ -2633,7 +2633,7 @@
             <article class="media-card">
               <div class="media-cover mcu-cover">
                 <span class="media-badge">Karakter 03</span>
-                <img src="https://variety.com/wp-content/uploads/2018/10/daredevil-season-3-e1539888008263.jpg?w=1000&h=667&crop=1" alt="Daredevil" onerror="this.style.display='none'; this.nextElementSibling.style.display='block';" />
+                <img src="https://variety.com/wp-content/uploads/2018/10/daredevil-season-3-e1539888008263.jpg?w=1000&h=667&crop=1" alt="Daredevil" data-character-num="03" data-fallback-index="0" onerror="handleCharacterCardImageError(this)" />
                 <span class="media-cover-fallback" style="display:none;">DD</span>
               </div>
               <div class="media-info">
@@ -4303,6 +4303,25 @@
       }
 ];
 
+    function tryNextCharacterImage(img, sources, fallback) {
+      const nextIndex = Number(img.dataset.fallbackIndex || 0) + 1;
+      if (nextIndex >= sources.length) return false;
+
+      img.dataset.fallbackIndex = String(nextIndex);
+      img.style.display = 'block';
+      if (fallback) fallback.style.display = 'none';
+      img.src = sources[nextIndex];
+      return true;
+    }
+
+    function handleCharacterCardImageError(img) {
+      const character = CHARACTERS_CATALOG.find((item) => item.num === img.dataset.characterNum);
+      const fallback = img.nextElementSibling;
+      if (character && tryNextCharacterImage(img, character.gallery, fallback)) return;
+      img.style.display = 'none';
+      if (fallback) fallback.style.display = 'block';
+    }
+
     function openCharacterModal(num) {
       const ch = CHARACTERS_CATALOG.find((item) => item.num === num);
       if (!ch) return;
@@ -4332,9 +4351,11 @@
         coverFallback.style.display = 'none';
       }
       coverEl.onerror = () => {
+        if (tryNextCharacterImage(coverEl, ch.gallery, coverFallback)) return;
         coverEl.style.display = 'none';
         if (coverFallback) coverFallback.style.display = 'grid';
       };
+      coverEl.dataset.fallbackIndex = '0';
       coverEl.src = ch.cover;
 
       let highlightWrap = document.getElementById('charHighlightTags');
@@ -4373,16 +4394,20 @@
           fallback.textContent = ch.name.split(/\s+/).map((part) => part[0]).join('').slice(0, 2).toUpperCase();
           fallback.style.cssText = 'display:none;position:absolute;inset:0;place-items:center;background:linear-gradient(145deg,rgba(96,165,250,.24),var(--surface-soft));color:var(--accent);font-size:1.1rem;font-weight:800;letter-spacing:.08em;';
           img.onerror = function() {
+            if (tryNextCharacterImage(this, ch.gallery, fallback)) return;
             this.style.display = 'none';
             fallback.style.display = 'grid';
           };
+          img.dataset.fallbackIndex = String(idx);
           thumbBtn.appendChild(img);
           thumbBtn.appendChild(fallback);
           thumbBtn.onclick = () => {
             coverEl.onerror = () => {
+              if (tryNextCharacterImage(coverEl, ch.gallery, coverFallback)) return;
               coverEl.style.display = 'none';
               if (coverFallback) coverFallback.style.display = 'grid';
             };
+            coverEl.dataset.fallbackIndex = String(idx);
             coverEl.style.display = 'block';
             if (coverFallback) coverFallback.style.display = 'none';
             coverEl.src = imgSrc;
