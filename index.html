@@ -1855,10 +1855,21 @@
       display: block;
     }
 
+    .character-gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
     @media (max-width: 600px) {
       .spotify-np-main,
       .film-overview-box {
         grid-template-columns: 1fr;
+      }
+
+      .character-gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
       }
 
       .spotify-np-cover,
@@ -2935,7 +2946,7 @@
           </div>
           <div style="margin-top:4px;">
             <div style="font-size:0.78rem;font-weight:700;color:var(--muted);margin-bottom:8px;">Galeri Foto Karakter — pilih foto untuk memperbarui tampilan utama</div>
-            <div id="charGalleryGrid" style="display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:12px;"></div>
+            <div id="charGalleryGrid" class="character-gallery-grid"></div>
 </div>
         </div>
 
